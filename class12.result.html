@@ -541,13 +541,15 @@
 </div>
 
 <script>
-    // Base64 Encoded PINs ke sath Student Data (Links updated with /preview)
+    const CLASS_NAME = "12";
+    const BACKEND_RESULT_URL = "https://msc-result-backend.onrender.com/api/result";
+
     const studentData = [
-        { roll: "101", name: "Rahul Kumar", securePin: "ODc5Nw==", pdfUrl: "https://drive.google.com/file/d/1HFLZ_UfSuyKoraSLdyuhRfoWEfXCkQCp/view?usp=drive_link" },
-        { roll: "102", name: "Pooja Kumari", securePin: "ODc5Nw==", pdfUrl: "https://drive.google.com/file/d/1xJvHmyc5R7LvfRLX6YLWuyWa96Ds1HL1/view?usp=drive_link" },
-        { roll: "103", name: "Amit Sharma", securePin: "ODc5Nw==", pdfUrl: "https://drive.google.com/file/d/1zR3vhddf_VKOBH-tMkvkppj2jwLCYlik/view?usp=drive_link" },
-        { roll: "104", name: "Rohit Verma", securePin: "ODc5Nw==", pdfUrl: "https://drive.google.com/file/d/12yBP88y0vIMP3wuwgk4oIIBKfnVYBc6Z/view?usp=drive_link" },
-        { roll: "105", name: "Neha Singh", securePin: "ODc5Nw==", pdfUrl: "https://drive.google.com/file/d/11TIkYm1rejYWV3LwfYNePlrv3WpmheOV/view?usp=drive_link" },
+        { roll: "101", name: "Rahul Kumar" },
+        { roll: "102", name: "Pooja Kumari" },
+        { roll: "103", name: "Amit Sharma" },
+        { roll: "104", name: "Rohit Verma" },
+        { roll: "105", name: "Neha Singh" }
     ];
 
     const tableBody = document.getElementById("studentTableBody");
@@ -560,8 +562,8 @@
     const eyeBtn = document.getElementById("eyeBtn");
     const clearBtn = document.getElementById("clearBtn");
 
-    let currentStudentUrl = "";
-    let currentPin = "";
+    let currentRollNo = "";
+    let isVerifying = false;
 
     function loadTable(data) {
         tableBody.innerHTML = "";
@@ -571,22 +573,23 @@
             tableBody.innerHTML = `<tr><td colspan="3" style="text-align: center; color: var(--text-muted); padding: 28px;">Koi student nahi mila!</td></tr>`;
             return;
         }
+
         data.forEach(student => {
-            let row = document.createElement('tr');
+            let row = document.createElement("tr");
             row.innerHTML = `
                 <td><span class="roll-badge">#${student.roll}</span></td>
                 <td><strong>${student.name}</strong></td>
                 <td style="text-align: center;"></td>
             `;
-            
-            let btn = document.createElement('button');
+
+            let btn = document.createElement("button");
             btn.type = "button";
             btn.className = "btn-view";
             btn.innerText = "View Copy";
             btn.onclick = function() {
-                openModal(student.roll, student.name, student.securePin, student.pdfUrl);
+                openModal(student.roll, student.name);
             };
-            
+
             row.cells[2].appendChild(btn);
             tableBody.appendChild(row);
         });
@@ -596,10 +599,10 @@
 
     function searchStudent() {
         let input = document.getElementById("searchBox");
-        let query = input.value.toLowerCase();
+        let query = input.value.trim().toLowerCase();
         clearBtn.style.display = query.length > 0 ? "block" : "none";
 
-        let filteredData = studentData.filter(student => 
+        let filteredData = studentData.filter(student =>
             student.roll.toLowerCase().includes(query) || student.name.toLowerCase().includes(query)
         );
         loadTable(filteredData);
@@ -611,10 +614,9 @@
         loadTable(studentData);
     }
 
-    function openModal(roll, name, pin, url) {
-        currentStudentUrl = url;
-        currentPin = pin;
-        modalInfo.innerHTML = `Roll No: <strong>${roll}</strong> (${name}) Aapna copy dekhne ke liye aapne aadhar card ke last 4-digit PIN dalein:`;
+    function openModal(roll, name) {
+        currentRollNo = String(roll).replace(/^#/, "").trim();
+        modalInfo.innerHTML = `Roll No: <strong>${currentRollNo}</strong> (${name}) Aapna copy dekhne ke liye aapne aadhar card ke last 4-digit PIN dalein:`;
         pinInput.value = "";
         errorMsg.innerText = "";
         pinInput.type = "password";
@@ -625,8 +627,8 @@
 
     function closeModal() {
         modal.style.display = "none";
-        currentStudentUrl = "";
-        currentPin = "";
+        currentRollNo = "";
+        errorMsg.innerText = "";
     }
 
     function togglePinVisibility() {
@@ -639,36 +641,53 @@
         }
     }
 
-    function validatePin() {
+    async function validatePin() {
+        if (isVerifying) return;
+
         let enteredPin = pinInput.value.trim();
-        
+
         if (enteredPin.length < 4) {
             errorMsg.innerText = "⚠️ Kripya poore 4 digits enter karein.";
             triggerShake();
             return;
         }
 
-        if (btoa(enteredPin) === currentPin) {
-            errorMsg.innerText = "";
-            
-            // Check karein ki URL hai ya nahi
-            if (currentStudentUrl && currentStudentUrl !== "") {
-                let pdfLink = currentStudentUrl;
-                closeModal();
-                
-                // Naye tab me PDF kholne ka direct aur sahi tarika
-                window.open(pdfLink, '_blank');
-            } else {
-                errorMsg.innerText = "❌ Error: Is student ka PDF link nahi mila!";
-            }
+        isVerifying = true;
+        errorMsg.innerText = "⏳ PIN verify......";
 
-        } else {
-            errorMsg.innerText = "❌ Galat PIN! Dobara sahi PIN dalein.";
-            pinInput.value = "";
-            pinInput.focus();
+        try {
+            const response = await fetch(BACKEND_RESULT_URL, {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({
+                    className: CLASS_NAME,
+                    rollNo: currentRollNo,
+                    pin: enteredPin
+                })
+            });
+
+            const data = await response.json();
+
+            if (response.ok && data.success && data.link) {
+                const pdfLink = data.link;
+                closeModal();
+                window.open(pdfLink, "_blank", "noopener,noreferrer");
+            } else {
+                errorMsg.innerText = "❌ " + (data.message || "Galat PIN! Dobara sahi PIN dalein.");
+                pinInput.value = "";
+                pinInput.focus();
+                triggerShake();
+            }
+        } catch (err) {
+            errorMsg.innerText = "⚠️ Server se connect nahi ho pa raha hai. 30-50 sec baad dobara try karein.";
             triggerShake();
+        } finally {
+            isVerifying = false;
         }
     }
+
     function triggerShake() {
         modalCard.classList.remove("shake");
         void modalCard.offsetWidth;
