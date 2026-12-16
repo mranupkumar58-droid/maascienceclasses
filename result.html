@@ -1,895 +1,1296 @@
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Maa Science Classes - test result</title>
-    <link rel="icon" type="image/png" href="Logo.png">
-    <meta name="description" content="Maa Science Classes best Education center in Mashrak.">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Test Results | MAA SCIENCE CLASSES</title>
+  <link rel="icon" type="image/png" href="Logo.png" />
+  <meta name="description" content="Maa Science Classes best education center in Mashrak, Saran, Bihar." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-main: #f8fafc;
+      --bg-white: #ffffff;
+      --navy-950: #091124;
+      --navy-900: #0f172a;
+      --navy-800: #1e293b;
+      --primary: #1d4ed8;
+      --primary-hover: #1e40af;
+      --primary-soft: #eff6ff;
+      --accent: #f59e0b;
+      --accent-soft: #fef3c7;
+      --teal: #0d9488;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --shadow-sm: 0 4px 14px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 14px 34px rgba(15, 23, 42, 0.09);
+      --shadow-lg: 0 24px 50px rgba(15, 23, 42, 0.16);
+    }
 
-            html {
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
       scroll-behavior: smooth;
     }
 
-        body {
-            background-color: #f4f8fc;
-            color: #333;
-        }
-
-/* result Hero Banner */
-        .result-hero {
-            margin-top: 67px;
-            background: linear-gradient(135deg, #0d1b2a, #1b263b, #1e3a8a);
-            padding: 60px 20px;
-            text-align: center;
-            color: #ffffff;
-            border-bottom: 4px solid #e63946;
-        }
-
-        .result-hero h1 {
-            font-size: 34px;
-            font-weight: 800;
-            letter-spacing: 1px;
-            margin-bottom: 12px;
-            text-transform: uppercase;
-        }
-
-        .result-hero h1 span {
-            color: #ff4d4d;
-        }
-
-        .result-hero p {
-            font-size: 15px;
-            color: #cbd5e1;
-            max-width: 650px;
-            margin: 0 auto 20px auto;
-            line-height: 1.5;
-        }
-
-        .hero-divider {
-            width: 100px;
-            height: 3px;
-            background: linear-gradient(90deg, #ff4d4d, #3b82f6);
-            margin: 0 auto;
-            border-radius: 2px;
-        }
-
-        .class-section {
-  background: #f8fafc;
-  padding: 60px 20px;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-}
-
-.class-container {
-  max-width: 1100px;
-  margin: 0 auto;
-  text-align: center;
-}
-
-.class-title {
-  font-size: 2rem;
-  font-weight: 700;
-  color: #0f172a;
-  margin-bottom: 8px;
-  letter-spacing: -0.5px;
-}
-
-.class-subtitle {
-  font-size: 0.95rem;
-  color: #64748b;
-  margin-bottom: 40px;
-}
-
-.class-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 20px;
-}
-
-.class-card {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  background: #ffffff;
-  padding: 22px 24px;
-  border-radius: 14px;
-  text-decoration: none;
-  border: 1px solid #e2e8f0;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  position: relative;
-  overflow: hidden;
-}
-
-/* Card hover animation */
-.class-card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 4px;
-  height: 100%;
-  background: #e50914; /* Theme Red */
-  opacity: 0;
-  transition: opacity 0.3s ease;
-}
-
-.card-icon {
-  width: 48px;
-  height: 48px;
-  background: #fee2e2;
-  color: #e50914;
-  border-radius: 10px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-  transition: all 0.3s ease;
-}
-
-.card-info {
-  text-align: left;
-}
-
-.card-info h3 {
-  font-size: 1.15rem;
-  font-weight: 600;
-  color: #1e293b;
-  margin: 0 0 4px 0;
-}
-
-.card-info span {
-  font-size: 0.825rem;
-  font-weight: 600;
-  color: #e50914;
-  transition: color 0.3s ease;
-}
-
-/* Hover States */
-.class-card:hover {
-  transform: translateY(-4px);
-  border-color: #fca5a5;
-  box-shadow: 0 12px 24px -6px rgba(229, 9, 20, 0.12);
-}
-
-.class-card:hover::before {
-  opacity: 1;
-}
-
-.class-card:hover .card-icon {
-  background: #e50914;
-  color: #ffffff;
-}
-
-/* ===== MOBILE RESPONSIVE DESIGN ===== */
-
-html, body {
-    width: 100%;
-    max-width: 100%;
-    overflow-x: hidden;
-}
-
-.navbar {
-    width: calc(100% - 30px);
-    max-width: 1270px;
-}
-
-/* Hamburger button */
-.menu-toggle {
-    display: none;
-    background: transparent;
-    border: none;
-    cursor: pointer;
-    padding: 8px;
-    z-index: 1002;
-}
-
-.menu-toggle span {
-    display: block;
-    width: 25px;
-    height: 3px;
-    margin: 5px 0;
-    background: #ffffff;
-    border-radius: 5px;
-    transition: all 0.3s ease;
-}
-
-/* Hamburger changes into X */
-.menu-toggle.active span:nth-child(1) {
-    transform: translateY(8px) rotate(45deg);
-}
-
-.menu-toggle.active span:nth-child(2) {
-    opacity: 0;
-}
-
-.menu-toggle.active span:nth-child(3) {
-    transform: translateY(-8px) rotate(-45deg);
-}
-
-/* Tablet and Mobile */
-@media (max-width: 768px) {
-
-    .navbar {
-        width: calc(100% - 20px);
-        height: 65px;
-        padding: 8px 12px;
-        border-radius: 15px;
-        flex-wrap: nowrap;
-        justify-content: space-between;
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      line-height: 1.6;
+      overflow-x: hidden;
     }
 
-    .nav-brand {
-        min-width: 0;
-        gap: 8px;
-        flex: 1;
+    h1, h2, h3, h4, .brand-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      letter-spacing: -0.02em;
     }
 
-    .nav-logo {
-        width: 38px;
-        height: 38px;
-        flex-shrink: 0;
+    img {
+      max-width: 100%;
+      display: block;
     }
 
-    .brand-text {
-        min-width: 0;
+    a {
+      text-decoration: none;
+      color: inherit;
     }
 
-    .brand-name {
-        font-size: 12px;
-        letter-spacing: 0;
-        white-space: nowrap;
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
     }
 
-    .brand-subtitle {
-        font-size: 9px;
-        letter-spacing: 0;
+    /* ================= PRELOADER ================= */
+    #preloader {
+      position: fixed;
+      inset: 0;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      z-index: 99999;
+      transition: opacity 0.45s ease, visibility 0.45s ease;
     }
 
-    .menu-toggle {
-        display: block;
-        flex-shrink: 0;
+    #preloader.hidden {
+      opacity: 0;
+      visibility: hidden;
     }
 
-    /* Right-side sliding drawer */
-    .nav-links {
-        display: flex;
-        position: fixed;
-        top: 75px;
-        right: -280px;
-
-        width: 250px;
-        max-width: calc(100vw - 30px);
-        padding: 20px;
-
-        flex-direction: column;
-        align-items: stretch;
-        gap: 8px;
-
-        background: #0f172a;
-        border: 1px solid rgba(255,255,255,0.12);
-        border-radius: 15px;
-        box-shadow: 0 8px 25px rgba(0,0,0,0.4);
-
-        transition: right 0.3s ease;
-        z-index: 1001;
+    .preloader-logo-wrap {
+      width: 88px;
+      height: 88px;
+      border-radius: 50%;
+      padding: 4px;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      margin-bottom: 16px;
+      animation: preloaderPulse 1.3s ease-in-out infinite alternate;
     }
 
-    .navbar.menu-open .nav-links {
-        right: 10px;
+    .preloader-logo-wrap img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      background: #ffffff;
     }
 
-    .nav-links a {
-        display: block;
-        width: 100%;
-        text-align: center;
-        padding: 13px;
-        font-size: 15px;
+    .preloader-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--navy-950);
+      letter-spacing: 0.6px;
+      margin-bottom: 14px;
     }
 
-    /* Result hero */
-    .result-hero {
-        margin-top: 67px;
-        padding: 45px 15px;
+    .preloader-bar {
+      width: 160px;
+      height: 4px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
     }
 
-    .result-hero h1 {
-        font-size: 28px;
+    .preloader-progress {
+      width: 100%;
+      height: 100%;
+      background: var(--primary);
+      transform-origin: left;
+      animation: loadBar 1.1s ease-out forwards;
     }
 
-    .result-hero p {
-        font-size: 14px;
+    @keyframes preloaderPulse {
+      from { transform: scale(0.95); }
+      to { transform: scale(1.04); }
     }
 
-    /* Class section */
-    .class-section {
-        padding: 40px 15px;
+    @keyframes loadBar {
+      0% { transform: scaleX(0); }
+      60% { transform: scaleX(0.75); }
+      100% { transform: scaleX(1); }
     }
 
-    .class-title {
-        font-size: 26px;
+    /* ================= TOP ANNOUNCEMENT BAR ================= */
+    .top-bar {
+      background: var(--navy-950);
+      color: #e2e8f0;
+      font-size: 13px;
+      padding: 9px 16px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     }
 
-    .class-subtitle {
-        font-size: 14px;
-        line-height: 1.5;
-        margin-bottom: 25px;
+    .top-bar-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
     }
 
-    .class-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 12px;
+    .top-badge {
+      background: rgba(245, 158, 11, 0.18);
+      color: #fbbf24;
+      font-weight: 700;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      letter-spacing: 0.4px;
+      margin-right: 8px;
     }
 
-    .class-card {
-        min-width: 0;
-        padding: 16px 10px;
-        gap: 10px;
-        flex-direction: column;
-        text-align: center;
+    .top-bar-links {
+      display: flex;
+      gap: 20px;
+      font-size: 12.5px;
+      color: #cbd5e1;
     }
 
-    .card-info {
-        text-align: center;
+    /* ================= STICKY NAVBAR ================= */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
     }
 
-    .card-info h3 {
-        font-size: 16px;
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 74px;
+      gap: 12px;
     }
 
-    .card-info span {
-        font-size: 12px;
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
     }
 
-    .card-icon {
-        width: 42px;
-        height: 42px;
+    .brand img {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      object-fit: cover;
+      border: 2px solid var(--primary);
+      flex-shrink: 0;
     }
 
-    footer {
-        margin-top: 20px;
-        padding: 18px 10px;
-        font-size: 12px;
-    }
-}
-
-/* Very small phones */
-@media (max-width: 380px) {
-
-    .brand-name {
-        font-size: 11px;
+    .brand-title {
+      font-size: 16.5px;
+      font-weight: 800;
+      color: var(--navy-950);
+      line-height: 1.15;
     }
 
-    .brand-subtitle {
-        font-size: 8px;
+    .brand-sub {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      font-weight: 500;
     }
 
-    .class-grid {
-        grid-template-columns: 1fr;
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 28px;
     }
 
-    .class-card {
-        flex-direction: row;
-        text-align: left;
-        padding: 16px;
+    .nav-menu a {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      transition: color 0.2s;
+      position: relative;
     }
 
-    .card-info {
-        text-align: left;
+    .nav-menu a:hover,
+    .nav-menu a.active {
+      color: var(--primary);
     }
 
-    .result-hero h1 {
-        font-size: 24px;
-    }
-}
-/* ===== SAME NAVBAR FOR ALL PAGES ===== */
-
-.navbar {
-    position: fixed;
-    top: 1px;
-    left: 50%;
-    transform: translateX(-50%);
-    width: calc(100% - 30px);
-    max-width: 1370px;
-    height: 65px;
-    background: rgba(15, 23, 42, 0.95);
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 0 20px;
-    z-index: 1000;
-    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
-    border-radius: 20px;
-    backdrop-filter: blur(10px);
-    border: 1px solid rgba(255,255,255,0.12);
-}
-
-.nav-brand {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-}
-
-.nav-logo {
-    height: 42px;
-    width: 42px;
-    border-radius: 50%;
-    object-fit: cover;
-}
-
-.brand-text {
-    display: flex;
-    flex-direction: column;
-}
-
-.brand-name {
-    color: #fff;
-    font-weight: 700;
-    font-size: 15px;
-    letter-spacing: 0.5px;
-}
-
-.brand-subtitle {
-    font-size: 10px;
-    color: #fff;
-    letter-spacing: 1px;
-}
-
-.nav-links {
-    display: flex;
-    gap: 8px;
-    align-items: center;
-}
-
-.nav-links a {
-    color: #e2e8f0;
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: 500;
-    padding: 8px 18px;
-    border-radius: 20px;
-    transition: all 0.3s ease;
-}
-
-.nav-links a:hover {
-    background: rgba(255,255,255,0.1);
-    color: white;
-}
-
-.nav-links a.active {
-    background: #e63946;
-    color: white;
-    font-weight: 600;
-}
-
-/* Hamburger */
-.menu-toggle {
-    display: none;
-    background: transparent;
-    border: none;
-    cursor: pointer;
-    padding: 8px;
-}
-
-.menu-toggle span {
-    display: block;
-    width: 25px;
-    height: 3px;
-    margin: 5px 0;
-    background: white;
-    border-radius: 5px;
-    transition: 0.3s;
-}
-
-/* Hamburger to Close */
-.menu-toggle.active span:nth-child(1) {
-    transform: translateY(8px) rotate(45deg);
-}
-
-.menu-toggle.active span:nth-child(2) {
-    opacity: 0;
-}
-
-.menu-toggle.active span:nth-child(3) {
-    transform: translateY(-8px) rotate(-45deg);
-}
-
-/* Mobile Navbar */
-@media (max-width: 768px) {
-
-    .navbar {
-        width: calc(100% - 20px);
-        height: 65px;
-        padding: 8px 12px;
+    .nav-menu .drawer-cta {
+      display: none;
     }
 
-    .nav-brand {
-        gap: 8px;
-        min-width: 0;
+    .nav-cta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
     }
 
-    .nav-logo {
-        width: 38px;
-        height: 38px;
-        flex-shrink: 0;
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 22px;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 14.5px;
+      cursor: pointer;
+      transition: all 0.22s ease;
+      border: none;
+      font-family: inherit;
+      white-space: nowrap;
     }
 
-    .brand-name {
-        font-size: 12px;
-        letter-spacing: 0;
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 8px 20px rgba(29, 78, 216, 0.24);
     }
 
-    .brand-subtitle {
-        font-size: 9px;
-        letter-spacing: 0;
+    .btn-primary:hover {
+      background: var(--primary-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 24px rgba(29, 78, 216, 0.32);
     }
 
-    .menu-toggle {
-        display: block;
-        flex-shrink: 0;
-        z-index: 1002;
+    .mobile-toggle {
+      display: none;
+      width: 40px;
+      height: 40px;
+      background: var(--bg-main);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      cursor: pointer;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      padding: 0;
+      transition: background 0.2s, border-color 0.2s;
     }
 
-    .nav-links {
-        display: flex;
-        position: fixed;
-        top: 75px;
-        right: -280px;
-        width: 250px;
-        max-width: calc(100vw - 30px);
-        padding: 20px;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 8px;
-        background: #0f172a;
-        border-radius: 15px;
-        box-shadow: 0 8px 25px rgba(0,0,0,0.4);
-        transition: right 0.3s ease;
-        z-index: 1001;
+    .mobile-toggle:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
     }
 
-    .navbar.menu-open .nav-links {
-        right: 10px;
+    .mobile-toggle span {
+      display: block;
+      width: 20px;
+      height: 2px;
+      background: var(--navy-950);
+      border-radius: 2px;
+      transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.2s ease;
+      transform-origin: center;
     }
 
-    .nav-links a {
-        display: block;
-        text-align: center;
-        padding: 13px;
-        font-size: 15px;
+    .mobile-toggle.active span:nth-child(1) {
+      transform: translateY(7px) rotate(45deg);
     }
-}
 
-@media (max-width: 380px) {
-    .brand-name {
-        font-size: 11px;
+    .mobile-toggle.active span:nth-child(2) {
+      opacity: 0;
+      transform: scaleX(0);
     }
-}
-/* Footer */
-footer {
-    background: #0f172a;
-    color: #94a3b8;
-    text-align: center;
-    padding: 20px;
-    font-size: 13px;
-    margin-top: 40px;
-}
-/* TEST RESULT HERO ANIMATION */
 
-@keyframes resultHeroFade {
-    from {
-        opacity: 0;
-        transform: translateY(35px);
+    .mobile-toggle.active span:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg);
     }
-    to {
+
+/* ================= ANIMATED BANNER ================= */
+    .page-banner {
+      position: relative;
+      padding: 58px 0;
+      background:
+        radial-gradient(circle at 85% 25%, rgba(29, 78, 216, 0.24), transparent 48%),
+        linear-gradient(135deg, var(--navy-950) 0%, var(--navy-800) 100%);
+      color: #ffffff;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      overflow: hidden;
+      isolation: isolate;
+    }
+
+    .page-banner::before {
+      content: "";
+      position: absolute;
+      width: 320px;
+      height: 320px;
+      right: -60px;
+      top: -90px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(96, 165, 250, 0.22), transparent 70%);
+      animation: bannerOrbFloat 6s ease-in-out infinite alternate;
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    @keyframes bannerOrbFloat {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(-24px, 18px) scale(1.12); }
+    }
+
+    .banner-anim {
+      opacity: 0;
+      transform: translateY(16px);
+      animation: bannerFadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .banner-anim.delay-1 { animation-delay: 0.1s; }
+    .banner-anim.delay-2 { animation-delay: 0.2s; }
+
+    @keyframes bannerFadeUp {
+      to {
         opacity: 1;
         transform: translateY(0);
+      }
     }
-}
 
-@keyframes resultDivider {
-    from {
-        width: 0;
-        opacity: 0;
+    .page-banner .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.4px;
+      color: #fbbf24;
+      margin-bottom: 10px;
     }
-    to {
-        width: 100px;
-        opacity: 1;
+
+    .page-banner h1 {
+      font-size: clamp(28px, 4.2vw, 44px);
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 10px;
     }
-}
 
-.result-hero h1 {
-    animation: resultHeroFade 0.9s ease both;
-}
-
-.result-hero p {
-    animation: resultHeroFade 1s ease 0.25s both;
-}
-
-.result-hero .hero-divider {
-    animation: resultDivider 1s ease 0.6s both;
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .result-hero h1,
-    .result-hero p,
-    .result-hero .hero-divider {
-        animation: none;
+    .page-banner h1 span {
+      color: #60a5fa;
     }
-}
-<!--footer-->
-  .simple-footer {
-    background-color: #0b1020;
-    color: #e2e8f0;
-    padding: 24px 20px 14px;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  }
 
-  .simple-footer-top {
-    max-width: 1120px;
-    margin: 0 auto 18px;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: center;
-    gap: 18px;
-  }
+    .page-banner p {
+      font-size: 15.5px;
+      color: #cbd5e1;
+      max-width: 620px;
+    }
 
-  .simple-brand {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-  }
+    .banner-line {
+      width: 84px;
+      height: 3px;
+      margin-top: 18px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #fbbf24, #60a5fa);
+      transform-origin: left;
+      animation: bannerLineGrow 0.8s ease 0.25s both;
+    }
 
-  .simple-logo {
-    width: 36px;
-    height: 36px;
-    border-radius: 50%;
-    object-fit: cover;
-    background: #ffffff;
-  }
+    @keyframes bannerLineGrow {
+      from { transform: scaleX(0); opacity: 0; }
+      to { transform: scaleX(1); opacity: 1; }
+    }
 
-  .simple-brand h3 {
-    margin: 0;
-    font-size: 15px;
-    font-weight: 700;
-    color: #ffffff;
-  }
+    @media (max-width: 768px) {
+      .page-banner {
+        padding: 42px 0;
+      }
 
-  .simple-brand p {
-    margin: 2px 0 0;
-    font-size: 12px;
-    color: #94a3b8;
-  }
+      .page-banner p {
+        font-size: 14.5px;
+      }
+    }
 
-  .simple-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 16px;
-  }
+    /* ================= RESULT CLASS SELECTION ================= */
+    .section {
+      padding: 76px 0;
+    }
 
-  .simple-links a {
-    color: #cbd5e1;
-    text-decoration: none;
-    font-size: 13.5px;
-  }
+    .section-head {
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto 44px;
+    }
 
-  .simple-links a:hover {
-    color: #60a5fa;
-  }
+    .section-head .eyebrow {
+      display: inline-block;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.4px;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
 
-  .simple-contact {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 13px;
-    color: #cbd5e1;
-  }
+    .section-head h2 {
+      font-size: clamp(26px, 3.5vw, 36px);
+      color: var(--navy-950);
+      margin-bottom: 10px;
+    }
 
-  .simple-contact a {
-    color: #e2e8f0;
-    text-decoration: none;
-  }
+    .section-head p {
+      color: var(--text-muted);
+      font-size: 15.5px;
+    }
 
-  .simple-contact a:hover {
-    color: #60a5fa;
-  }
+    .result-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+    }
 
-  .simple-footer-bottom {
-    max-width: 1120px;
-    margin: 0 auto;
-    padding-top: 12px;
-    padding-right: 54px;
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: 10px;
-    font-size: 12px;
-    color: #94a3b8;
-  }
-
-  @media (max-width: 768px) {
-    .simple-footer-top,
-    .simple-footer-bottom {
+    .result-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 26px 22px;
+      display: flex;
       flex-direction: column;
-      align-items: flex-start;
-      padding-right: 0;
+      justify-content: space-between;
+      gap: 20px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
     }
-  }
-    </style>
-</head> 
+
+    .result-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+      border-color: #93c5fd;
+    }
+
+    .result-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .result-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    .result-card:hover .result-icon {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .result-badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: #b45309;
+    }
+
+    .result-card h3 {
+      font-size: 20px;
+      color: var(--navy-950);
+      margin-bottom: 6px;
+    }
+
+    .result-card p {
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    .result-cta {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--primary);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: gap 0.2s ease, color 0.2s ease;
+    }
+
+    .result-card:hover .result-cta {
+      color: var(--primary-hover);
+      gap: 10px;
+    }
+
+    /* ================= MULTI-COLUMN FOOTER ================= */
+    .footer {
+      background: var(--navy-950);
+      color: #cbd5e1;
+      padding: 60px 0 24px;
+      margin-top: 20px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+      gap: 36px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer h4 {
+      color: #ffffff;
+      font-size: 16px;
+      margin-bottom: 16px;
+    }
+
+    .footer p, .footer li {
+      font-size: 14px;
+      color: #94a3b8;
+      margin-bottom: 10px;
+      list-style: none;
+    }
+
+    .footer a:hover {
+      color: #ffffff;
+    }
+
+    .footer-bottom {
+      padding-top: 22px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 13px;
+      color: #94a3b8;
+    }
+
+    /* ================= ADMISSION & DEMO MODAL ================= */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(9, 17, 36, 0.68);
+      backdrop-filter: blur(6px);
+      z-index: 2000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-overlay.open {
+      display: flex;
+    }
+
+    .admission-modal {
+      background: #ffffff;
+      width: 100%;
+      max-width: 520px;
+      border-radius: 20px;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.3);
+      overflow: hidden;
+      animation: modalPop 0.25s ease-out;
+      max-height: 92vh;
+      overflow-y: auto;
+    }
+
+    @keyframes modalPop {
+      from { opacity: 0; transform: scale(0.95) translateY(10px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+
+    .modal-header {
+      background: linear-gradient(135deg, var(--navy-950), var(--primary));
+      color: #ffffff;
+      padding: 22px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .modal-header h3 {
+      font-size: 20px;
+      margin-bottom: 4px;
+    }
+
+    .modal-header p {
+      font-size: 13px;
+      color: #dbeafe;
+    }
+
+    .modal-close {
+      background: rgba(255, 255, 255, 0.15);
+      border: none;
+      color: #ffffff;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      font-size: 20px;
+      line-height: 1;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .modal-close:hover {
+      background: rgba(255, 255, 255, 0.28);
+    }
+
+    .admission-form {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .form-group label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--navy-900);
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1.5px solid var(--border);
+      border-radius: 9px;
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--text-main);
+      background: #ffffff;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.12);
+    }
+
+    .form-status {
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 10px 12px;
+      border-radius: 8px;
+      display: none;
+    }
+
+    .form-status.success {
+      display: block;
+      background: #dcfce7;
+      color: #166534;
+      border: 1px solid #86efac;
+    }
+
+    .form-status.error {
+      display: block;
+      background: #fee2e2;
+      color: #991b1b;
+      border: 1px solid #fca5a5;
+    }
+
+    /* ================= FLOATING WHATSAPP ICON BUTTON ================= */
+    .wa-btn {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 999;
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: #16a34a;
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 25px rgba(22, 163, 74, 0.35);
+      transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .wa-btn:hover {
+      background: #15803d;
+      transform: translateY(-3px) scale(1.04);
+      box-shadow: 0 14px 30px rgba(22, 163, 74, 0.45);
+    }
+
+    .wa-btn svg {
+      width: 28px;
+      height: 28px;
+      fill: currentColor;
+    }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 1024px) {
+      .result-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .top-bar-links {
+        display: none;
+      }
+
+      .container {
+        padding: 0 14px;
+      }
+
+      .nav-wrap {
+        height: 68px;
+        gap: 8px;
+      }
+
+      .brand {
+        gap: 8px;
+      }
+
+      .brand img {
+        width: 38px;
+        height: 38px;
+        border-radius: 10px;
+      }
+
+      .brand-title {
+        font-size: 13.5px;
+      }
+
+      .brand-sub {
+        font-size: 10px;
+      }
+
+      .nav-cta {
+        gap: 8px;
+      }
+
+      .nav-cta .btn-primary {
+        padding: 8px 13px;
+        font-size: 12.5px;
+        border-radius: 8px;
+        white-space: nowrap;
+        box-shadow: 0 4px 12px rgba(29, 78, 216, 0.22);
+      }
+
+      .mobile-toggle {
+        display: flex;
+      }
+
+      .nav-menu {
+        position: fixed;
+        top: 68px;
+        left: 0;
+        right: 0;
+        background: rgba(255, 255, 255, 0.98);
+        backdrop-filter: blur(14px);
+        flex-direction: column;
+        align-items: stretch;
+        padding: 16px 20px 24px;
+        gap: 6px;
+        border-bottom: 1px solid var(--border);
+        box-shadow: 0 18px 36px rgba(15, 23, 42, 0.14);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-14px);
+        transition: opacity 0.28s ease, transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.28s;
+      }
+
+      .nav-menu.open {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+      }
+
+      .nav-menu a {
+        padding: 11px 14px;
+        border-radius: 10px;
+        font-size: 15px;
+        opacity: 0;
+        transform: translateX(-10px);
+        transition: opacity 0.25s ease, transform 0.25s ease, background 0.2s, color 0.2s;
+      }
+
+      .nav-menu.open a {
+        opacity: 1;
+        transform: translateX(0);
+      }
+
+      .nav-menu.open a:nth-child(1) { transition-delay: 0.04s; }
+      .nav-menu.open a:nth-child(2) { transition-delay: 0.08s; }
+      .nav-menu.open a:nth-child(3) { transition-delay: 0.12s; }
+      .nav-menu.open a:nth-child(4) { transition-delay: 0.16s; }
+      .nav-menu.open a:nth-child(5) { transition-delay: 0.20s; }
+
+      .nav-menu a:hover,
+      .nav-menu a.active {
+        background: var(--primary-soft);
+      }
+
+      .nav-menu .drawer-cta {
+        display: flex;
+        margin-top: 8px;
+        width: 100%;
+      }
+
+      .result-grid,
+      .footer-grid,
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 390px) {
+      .brand-title {
+        font-size: 12px;
+      }
+
+      .brand-sub {
+        display: none;
+      }
+    }
+  </style>
+</head>
 <body>
-<!-- Responsive Floating Navbar -->
-<nav class="navbar">
-    <div class="nav-brand">
-        <img src="logo.jpeg" alt="Logo" class="nav-logo">
-        <div class="brand-text">
-            <span class="brand-name">MAA SCIENCE CLASSES</span>
-            <span class="brand-subtitle">Mashrak, Saran, Bihar</span>
-        </div>
+
+  <!-- Top Announcement Strip -->
+  <div class="top-bar">
+    <div class="top-bar-inner">
+      <div>
+        <span class="top-badge">ADMISSIONS OPEN</span>
+        New Batches for Class 9th, 10th, 11th &amp; 12th (Science) Started!
+      </div>
+      <div class="top-bar-links">
+        <span>📍 Mashrak, Saran, Bihar</span>
+        <a href="tel:+919065586262">📞 +91 9065586262</a>
+      </div>
     </div>
+  </div>
 
-    <button class="menu-toggle"
-            id="menuToggle"
-            aria-label="Open navigation menu"
-            aria-expanded="false"
-            aria-controls="navLinks">
-        <span></span>
-        <span></span>
-        <span></span>
-    </button>
+  <!-- Sticky Header -->
+  <header class="header">
+    <div class="container nav-wrap">
+      <a href="/" class="brand">
+        <img src="logo.jpeg" alt="Maa Science Classes Logo" />
+        <div>
+          <div class="brand-title">MAA SCIENCE CLASSES</div>
+          <div class="brand-sub">Mashrak, Saran • Bihar </div>
+        </div>
+      </a>
 
-    <div class="nav-links" id="navLinks">
+      <nav class="nav-menu" id="navMenu">
         <a href="/">Home</a>
         <a href="/about">About</a>
         <a href="/courses">Courses</a>
-        <a href="/contact">Contact</a>
         <a href="/result" class="active">Test Result</a>
-    </div>
-</nav>
-   <!-- About Hero Banner -->
-    <section class="result-hero">
-        <h1>class <span>test</span> result</h1>
-        <p>Select your class and enter your roll code to view or download test copies.</p>
-        <div class="hero-divider"></div>
-    </section>
+        <a href="/contact">Contact</a>
+        <button type="button" class="btn btn-primary drawer-cta open-admission-btn" data-type="New Admission">
+          Enroll Now &rarr;
+        </button>
+      </nav>
 
-<section class="class-section">
-  <div class="class-container">
-    <h2 class="class-title">Select Your Class</h2>
-    <p class="class-subtitle">Choose your grade to access test results and study materials</p>
-
-    <div class="class-grid">
-      <!-- Class 9 -->
-      <a href="/class9.result" class="class-card">
-        <div class="card-icon">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
-        </div>
-        <div class="card-info">
-          <h3>Class 9<sup>th</sup></h3>
-          <span>View Results &rarr;</span>
-        </div>
-      </a>
-
-      <!-- Class 10 -->
-      <a href="/class10.result" class="class-card">
-        <div class="card-icon">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
-        </div>
-        <div class="card-info">
-          <h3>Class 10<sup>th</sup></h3>
-          <span>View Results &rarr;</span>
-        </div>
-      </a>
-
-      <!-- Class 11 -->
-      <a href="/class11.result" class="class-card">
-        <div class="card-icon">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
-        </div>
-        <div class="card-info">
-          <h3>Class 11<sup>th</sup></h3>
-          <span>View Results &rarr;</span>
-        </div>
-      </a>
-
-      <!-- Class 12 -->
-      <a href="/class12.result" class="class-card">
-        <div class="card-icon">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
-        </div>
-        <div class="card-info">
-          <h3>Class 12<sup>th</sup></h3>
-          <span>View Results &rarr;</span>
-        </div>
-      </a>
-    </div>
-  </div>
-</section>
-<!-- Footer -->
-     <footer class="simple-footer">
-  <div class="simple-footer-top">
-    <div class="simple-brand">
-      <img src="logo.jpeg" alt="Maa Science Classes" class="simple-logo" />
-      <div>
-        <h3>MAA SCIENCE CLASSES</h3>
-        <p>Mashrak, Saran, Bihar</p>
+      <div class="nav-cta">
+        <button type="button" class="btn btn-primary open-admission-btn" data-type="New Admission">
+          Enroll Now
+        </button>
+        <button
+          type="button"
+          class="mobile-toggle"
+          id="menuBtn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
       </div>
     </div>
+  </header>
 
-    <div class="simple-links">
-      <a href="/">Home</a>
-      <a href="/about">About</a>
-      <a href="/courses">Courses</a>
-      <a href="/result">Test Result</a>
-      <a href="/contact">Contact</a>
+<!-- Animated Banner -->
+  <section class="page-banner">
+    <div class="container">
+      <span class="eyebrow banner-anim">Student Evaluation</span>
+      <h1 class="banner-anim delay-1">Class <span>Test</span> Results</h1>
+      <p class="banner-anim delay-2">Select your class to view weekly test marks, performance reports, and answer sheets.</p>
+      <div class="banner-line"></div>
     </div>
+  </section>
 
+  <!-- Select Class Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Select Your Class</span>
+        <h2>Choose Your Batch</h2>
+        <p>Click on your class below to check your test results.</p>
+      </div>
 
-    <div class="simple-contact">
-      <span>•</span>
-      <span>Mashrak, Bihar</span>
+      <div class="result-grid">
+        <a href="/class9.result" class="result-card">
+          <div>
+            <div class="result-top">
+              <div class="result-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                </svg>
+              </div>
+              <span class="result-badge">FOUNDATION</span>
+            </div>
+            <h3>Class 9<sup>th</sup></h3>
+            <p>Weekly &amp; monthly test scores for Class 9 students.</p>
+          </div>
+          <span class="result-cta">View Results &rarr;</span>
+        </a>
+
+        <a href="/class10.result" class="result-card">
+          <div>
+            <div class="result-top">
+              <div class="result-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                </svg>
+              </div>
+              <span class="result-badge">BOARD SPECIAL</span>
+            </div>
+            <h3>Class 10<sup>th</sup></h3>
+            <p>Board pattern test results and performance tracking.</p>
+          </div>
+          <span class="result-cta">View Results &rarr;</span>
+        </a>
+
+        <a href="/class11.result" class="result-card">
+          <div>
+            <div class="result-top">
+              <div class="result-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </div>
+              <span class="result-badge">INTERMEDIATE</span>
+            </div>
+            <h3>Class 11<sup>th</sup></h3>
+            <p>Subject-wise test results for Class 11 Science batch.</p>
+          </div>
+          <span class="result-cta">View Results &rarr;</span>
+        </a>
+
+        <a href="/class12.result" class="result-card">
+          <div>
+            <div class="result-top">
+              <div class="result-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </div>
+              <span class="result-badge">TARGET 2027</span>
+            </div>
+            <h3>Class 12<sup>th</sup></h3>
+            <p>Mock test scores and exam readiness reports for Class 12.</p>
+          </div>
+          <span class="result-cta">View Results &rarr;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>MAA SCIENCE CLASSES</h4>
+          <p>A trusted science coaching institute in Mashrak, Saran, Bihar—committed to strong academic foundations and consistent board results for Classes 9th to 12th.</p>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/courses">Courses</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Student Resources</h4>
+          <ul>
+            <li><a href="/result">Test Results</a></li>
+            <li><a href="/physics-notes">Physics Notes</a></li>
+            <li><a href="/chemistry-notes">Chemistry Notes</a></li>
+            <li><a href="/biology-notes">Biology Notes</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contact Details</h4>
+          <p>📍 Mashrak, Saran, Bihar</p>
+          <p>📞 +91 9065586262</p>
+          <p>🕒 Mon – Sat: 6:00 AM – 6:00 PM</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 MAA SCIENCE CLASSES. All Rights Reserved.</span>
+        <span>Designed &amp; Developed by Anup Kumar</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Unified Admission & Demo Modal -->
+  <div class="modal-overlay" id="admissionModal" aria-hidden="true">
+    <div class="admission-modal" role="dialog" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <div>
+          <h3 id="modalTitle">Student Admission &amp; Demo Form</h3>
+          <p>Maa Science Classes • Mashrak, Saran, Bihar</p>
+        </div>
+        <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close form">&times;</button>
+      </div>
+
+      <form class="admission-form" id="admissionForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="studentName">Student's Full Name *</label>
+            <input type="text" id="studentName" name="studentName" placeholder="Enter student's name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="fatherName">Father's Name *</label>
+            <input type="text" id="fatherName" name="fatherName" placeholder="Enter father's name" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phoneNumber">Phone / WhatsApp Number *</label>
+            <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="10-digit mobile number" pattern="[0-9]{10}" required />
+          </div>
+
+          <div class="form-group">
+            <label for="studentClass">Select Class *</label>
+            <select id="studentClass" name="studentClass" required>
+              <option value="">Choose class</option>
+              <option value="Class 12th (PCMB)">Class 12th (PCMB)</option>
+              <option value="Class 12th Arts">Class 12th Arts</option>
+              <option value="Class 11th (PCMB)">Class 11th (PCMB)</option>
+              <option value="Class 10th">Class 10th</option>
+              <option value="Class 9th">Class 9th</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="medium">Medium *</label>
+            <select id="medium" name="medium" required>
+              <option value="Hindi Medium">Hindi Medium</option>
+              <option value="English Medium">English Medium</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="applicationType">Application Type *</label>
+            <select id="applicationType" name="applicationType" required>
+              <option value="New Admission">New Admission</option>
+              <option value="Free Demo Class">Free Demo Class</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="address">Full Address (Village / Post / Block) *</label>
+          <textarea id="address" name="address" rows="2" placeholder="Enter complete address" required></textarea>
+        </div>
+
+        <div class="form-status" id="formStatus"></div>
+
+        <button type="submit" class="btn btn-primary" id="submitAdmissionBtn" style="width: 100%; padding: 13px;">
+          Submit Application
+        </button>
+      </form>
     </div>
   </div>
 
-  <div class="simple-footer-bottom">
-    <span>© 2026 MAA SCIENCE CLASSES. All Rights Reserved.</span>
-    <span>Designed by Anup Kumar</span>
-  </div>
-</footer>
+  <!-- Floating Direct WhatsApp Button -->
+  <a
+    href="https://wa.me/918797589306?text=Hello%20Maa%20Science%20Classes%2C%20I%20would%20like%20to%20enquire%20about%20admissions%20and%20batch%20timings."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="wa-btn"
+    aria-label="Chat on WhatsApp"
+    title="Chat on WhatsApp"
+  >
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path d="M16.004 2.667C8.636 2.667 2.667 8.636 2.667 16c0 2.357.614 4.656 1.78 6.683L2.56 29.44l6.94-1.82a13.27 13.27 0 0 0 6.504 1.713C23.37 29.333 29.333 23.37 29.333 16c0-7.364-5.963-13.333-13.329-13.333zm7.767 18.887c-.324.912-1.88 1.744-2.62 1.856-.668.1-1.512.14-2.44-.156-.564-.18-1.288-.42-2.212-.82-3.892-1.68-6.432-5.6-6.628-5.86-.196-.26-1.584-2.108-1.584-4.02s1-2.852 1.356-3.24c.356-.388.776-.484 1.036-.484.26 0 .52.004.748.016.24.012.56-.092.876.668.324.78 1.104 2.692 1.2 2.888.096.196.16.424.032.684-.128.26-.192.424-.384.652-.192.228-.404.508-.576.684-.192.192-.392.4-.168.784.224.384.996 1.644 2.14 2.664 1.472 1.312 2.712 1.72 3.096 1.912.384.192.608.16.832-.096.224-.256.96-1.12 1.216-1.504.256-.384.512-.32.864-.192.352.128 2.24 1.056 2.624 1.248.384.192.64.288.736.448.096.16.096.928-.228 1.84z" />
+    </svg>
+  </a>
 
-</body>    
-<!--===================js code==================-->
-<script>
-  document.addEventListener("DOMContentLoaded", function () {
-
-    const menuToggle = document.getElementById("menuToggle");
-    const navbar = document.querySelector(".navbar");
-
-    if (!menuToggle || !navbar) return;
-
-    function closeMenu() {
-        navbar.classList.remove("menu-open");
-        menuToggle.classList.remove("active");
-        menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.setAttribute("aria-label", "Open navigation menu");
-    }
-
-    menuToggle.addEventListener("click", function () {
-        const isOpen = navbar.classList.toggle("menu-open");
-
-        menuToggle.classList.toggle("active", isOpen);
-        menuToggle.setAttribute("aria-expanded", isOpen);
-        menuToggle.setAttribute(
-            "aria-label",
-            isOpen ? "Close navigation menu" : "Open navigation menu"
-        );
+  <script>
+    window.addEventListener("load", function () {
+      const preloader = document.getElementById("preloader");
+      if (!preloader) return;
+      setTimeout(function () {
+        preloader.classList.add("hidden");
+        setTimeout(function () {
+          preloader.style.display = "none";
+        }, 450);
+      }, 750);
     });
 
-    document.querySelectorAll(".nav-links a").forEach(function (link) {
-        link.addEventListener("click", closeMenu);
-    });
+    document.addEventListener("DOMContentLoaded", function () {
+      const menuBtn = document.getElementById("menuBtn");
+      const navMenu = document.getElementById("navMenu");
 
-    document.addEventListener("click", function (event) {
-        if (!navbar.contains(event.target)) {
-            closeMenu();
+      function closeNavMenu() {
+        if (!menuBtn || !navMenu) return;
+        navMenu.classList.remove("open");
+        menuBtn.classList.remove("active");
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.setAttribute("aria-label", "Open navigation menu");
+      }
+
+      if (menuBtn && navMenu) {
+        menuBtn.addEventListener("click", function (e) {
+          e.stopPropagation();
+          const isOpen = navMenu.classList.toggle("open");
+          menuBtn.classList.toggle("active", isOpen);
+          menuBtn.setAttribute("aria-expanded", String(isOpen));
+          menuBtn.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
+        });
+
+        navMenu.querySelectorAll("a, button").forEach(function (item) {
+          item.addEventListener("click", closeNavMenu);
+        });
+
+        document.addEventListener("click", function (e) {
+          if (!navMenu.contains(e.target) && !menuBtn.contains(e.target)) {
+            closeNavMenu();
+          }
+        });
+      }
+
+      const modal = document.getElementById("admissionModal");
+      const closeModalBtn = document.getElementById("closeModalBtn");
+      const admissionForm = document.getElementById("admissionForm");
+      const submitBtn = document.getElementById("submitAdmissionBtn");
+      const formStatus = document.getElementById("formStatus");
+      const appTypeSelect = document.getElementById("applicationType");
+      const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzU9Cbd0TIp7EEUlqYNme_69dUDGJDISvu7CJDl0ESki5In64Xnlo5R_t-T-7Hacf9VLw/exec";
+
+      function openModal(type) {
+        if (type && appTypeSelect) appTypeSelect.value = type;
+        formStatus.className = "form-status";
+        formStatus.textContent = "";
+        modal.classList.add("open");
+        modal.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeModal() {
+        modal.classList.remove("open");
+        modal.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+      }
+
+      document.querySelectorAll(".open-admission-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          openModal(btn.getAttribute("data-type") || "New Admission");
+        });
+      });
+
+      if (closeModalBtn) closeModalBtn.addEventListener("click", closeModal);
+      modal.addEventListener("click", function (e) {
+        if (e.target === modal) closeModal();
+      });
+
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") {
+          closeNavMenu();
+          if (modal.classList.contains("open")) closeModal();
         }
-    });
+      });
 
-    document.addEventListener("keydown", function (event) {
-        if (event.key === "Escape") {
-            closeMenu();
+      admissionForm.addEventListener("submit", async function (e) {
+        e.preventDefault();
+        if (!GOOGLE_SCRIPT_URL || GOOGLE_SCRIPT_URL === "YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL") {
+          formStatus.className = "form-status success";
+          formStatus.textContent = "Form details captured! Connect your Google Sheet URL whenever you are ready.";
+          return;
         }
-    });
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Submitting...";
+        formStatus.className = "form-status";
 
-});
-</script>
+        try {
+          await fetch(GOOGLE_SCRIPT_URL, {
+            method: "POST",
+            mode: "no-cors",
+            body: new FormData(admissionForm)
+          });
+          formStatus.className = "form-status success";
+          formStatus.textContent = "Thank you! Your application has been submitted successfully.";
+          admissionForm.reset();
+          setTimeout(closeModal, 2200);
+        } catch (error) {
+          formStatus.className = "form-status error";
+          formStatus.textContent = "Submission failed. Please check your internet connection and try again.";
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = "Submit Application";
+        }
+      });
+    });
+  </script>
+</body>
 </html>

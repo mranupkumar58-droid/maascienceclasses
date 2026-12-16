@@ -1,1453 +1,1498 @@
-<!DOCTYPE html>
-<html lang="hi">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Maa Science Classes - Courses</title>
-    <link rel="icon" type="image/png" href="Logo.png">
-    <meta name="description" content="Maa Science Classes best Education center in Mashrak.">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
 
-            html {
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Courses | MAA SCIENCE CLASSES</title>
+  <link rel="icon" type="image/png" href="Logo.png" />
+  <meta name="description" content="Maa Science Classes best education center in Mashrak, Saran, Bihar." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-main: #f8fafc;
+      --bg-white: #ffffff;
+      --navy-950: #091124;
+      --navy-900: #0f172a;
+      --navy-800: #1e293b;
+      --primary: #1d4ed8;
+      --primary-hover: #1e40af;
+      --primary-soft: #eff6ff;
+      --accent: #f59e0b;
+      --accent-soft: #fef3c7;
+      --teal: #0d9488;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --shadow-sm: 0 4px 14px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 14px 34px rgba(15, 23, 42, 0.09);
+      --shadow-lg: 0 24px 50px rgba(15, 23, 42, 0.16);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
       scroll-behavior: smooth;
     }
 
-        body {
-            background-color: #f4f8fc;
-            color: #333;
-        }
-
-        /* Modern Floating Rounded Pill Navbar */
-        .navbar {
-            position: fixed;
-            top: 1px;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 100%;
-            max-width: 100%;
-            height: 65px;
-            background: rgba(15, 23, 42, 0.95);
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 0 20px;
-            z-index: 1000;
-            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
-            border-radius: 20px;
-            backdrop-filter: blur(10px);
-             box-sizing: border-box;
-            border: 1px solid rgba(255, 255, 255, 0.12);
-        }
-
-        .nav-brand {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-
-        .nav-logo {
-            height: 42px;
-            width: 42px;
-            border-radius: 50%;
-            object-fit: cover;
-        }
-
-        .brand-subtitle{
-          font-size: 10px;
-          color: #ffffff;
-          letter-spacing: 1px;
-        }
-        .brand-text {
-            display: flex;
-            flex-direction: column;
-        }
-
-        .brand-name {
-            color: #ffffff;
-            font-weight: 700;
-            font-size: 15px;
-            letter-spacing: 0.5px;
-        }
-
-        .brand-tagline {
-            color: #ff4d4d;
-            font-size: 10px;
-            font-weight: 500;
-            letter-spacing: 0.5px;
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 8px;
-            align-items: center;
-        }
-
-        .nav-links a {
-            color: #e2e8f0;
-            text-decoration: none;
-            font-size: 14px;
-            font-weight: 500;
-            padding: 8px 18px;
-            border-radius: 20px;
-            transition: all 0.3s ease;
-            background: transparent;
-        }
-
-        .nav-links a:hover {
-            background: rgba(255, 255, 255, 0.1);
-            color: #ffffff;
-        }
-
-        .nav-links a.active {
-            background: #e63946;
-            color: #ffffff;
-            font-weight: 600;
-            box-shadow: 0 4px 15px rgba(230, 57, 70, 0.4);
-        }
-
-        /* Hamburger button - hidden on desktop */
-.menu-toggle {
-    display: none;
-    background: transparent;
-    border: none;
-    cursor: pointer;
-    padding: 8px;
-}
-
-.menu-toggle span {
-    display: block;
-    width: 25px;
-    height: 3px;
-    margin: 5px 0;
-    background: #ffffff;
-    border-radius: 5px;
-}
-
-/* Mobile navbar */
-@media (max-width: 768px) {
-    .navbar {
-        width: calc(100% - 20px);
-        max-width: 100%;
-        height: auto;
-        min-height: 65px;
-        padding: 10px 14px;
-        flex-wrap: wrap;
-        justify-content: space-between;
-        gap: 10px;
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      line-height: 1.6;
+      overflow-x: hidden;
     }
 
-    .nav-brand {
-        min-width: 0;
-        gap: 8px;
+    h1, h2, h3, h4, .brand-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      letter-spacing: -0.02em;
     }
 
-    .nav-logo {
-        width: 40px;
-        height: 40px;
-        flex-shrink: 0;
+    img {
+      max-width: 100%;
+      display: block;
     }
 
-    .brand-name {
-        font-size: 13px;
-        letter-spacing: 0;
+    a {
+      text-decoration: none;
+      color: inherit;
     }
 
-    .menu-toggle {
-        display: block;
-        flex-shrink: 0;
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
     }
 
-    .nav-links {
-        display: none;
-        width: 100%;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 5px;
+    /* ================= TOP ANNOUNCEMENT BAR ================= */
+    .top-bar {
+      background: var(--navy-950);
+      color: #e2e8f0;
+      font-size: 13px;
+      padding: 9px 16px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     }
 
-    .nav-links a {
-        display: block;
-        text-align: center;
-        padding: 12px;
-        font-size: 15px;
+    .top-bar-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
     }
 
-    .navbar.menu-open .nav-links {
-        display: flex;
-    }
-}
-        
-        /* Courses Hero Banner */
-        .courses-hero {
-            margin-top: 67px;
-            background: linear-gradient(135deg, #0d1b2a, #1b263b, #1e3a8a);
-            padding: 60px 20px;
-            text-align: center;
-            color: #ffffff;
-            border-bottom: 4px solid #e63946;
-        }
-
-        .courses-hero h1 {
-            font-size: 34px;
-            font-weight: 800;
-            letter-spacing: 1px;
-            margin-bottom: 12px;
-            text-transform: uppercase;
-        }
-
-        .courses-hero h1 span {
-            color: #ff4d4d;
-        }
-
-        .courses-hero p {
-            font-size: 15px;
-            color: #cbd5e1;
-            max-width: 650px;
-            margin: 0 auto 20px auto;
-            line-height: 1.5;
-        }
-
-        .hero-divider {
-            width: 100px;
-            height: 3px;
-            background: linear-gradient(90deg, #ff4d4d, #3b82f6);
-            margin: 0 auto;
-            border-radius: 2px;
-        }
-
-        /* Academic Programs Grid Section */
-        .programs-section {
-            padding: 50px 8%;
-            text-align: center;
-        }
-
-        .section-title {
-            font-size: 28px;
-            color: #173f70;
-            font-weight: 800;
-            margin-bottom: 40px;
-            letter-spacing: 0.5px;
-        }
-
-        .course-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 30px;
-            max-width: 1150px;
-            margin: 0 auto;
-        }
-
-        /* Modern Card Styling */
-        .course-card {
-            background: #ffffff;
-            padding: 26px;
-            border-radius: 18px;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            text-align: left;
-            box-shadow: 0 6px 20px rgba(0, 50, 100, 0.07);
-            border: 1px solid rgba(22, 140, 255, 0.15);
-            transition: all 0.35s ease;
-            position: relative;
-        }
-
-        .course-card:hover {
-            transform: translateY(-7px);
-            box-shadow: 0 15px 35px rgba(22, 140, 255, 0.18);
-            border-color: #3b82f6;
-        }
-
-        .card-badge {
-            position: absolute;
-            top: 15px;
-            right: 15px;
-            background: #fee2e2;
-            color: #dc2626;
-            font-size: 11px;
-            font-weight: 700;
-            padding: 4px 10px;
-            border-radius: 20px;
-        }
-
-        .course-card-top {
-            display: flex;
-            align-items: flex-start;
-            gap: 18px;
-            margin-bottom: 15px;
-        }
-
-        .course-icon {
-            min-width: 60px;
-            height: 60px;
-            background: linear-gradient(135deg, #eff6ff, #dbeafe);
-            border-radius: 14px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 28px;
-        }
-
-        .course-info h3 {
-            font-size: 19px;
-            color: #0f172a;
-            margin-bottom: 6px;
-            font-weight: 700;
-        }
-
-        .course-info p {
-            font-size: 13.5px;
-            color: #64748b;
-            line-height: 1.5;
-        }
-
-        .course-rating {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            margin: 10px 0;
-            font-size: 12px;
-        }
-
-        .rating-text {
-            color: #64748b;
-            font-weight: 600;
-        }
-
-        .course-features {
-            display: flex;
-            flex-direction: column;
-            gap: 6px;
-            margin: 15px 0;
-            font-size: 13px;
-            color: #475569;
-            background: #f8fafc;
-            padding: 10px 14px;
-            border-radius: 8px;
-            border-left: 3px solid #167be5;
-        }
-
-        .course-card-bottom {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding-top: 15px;
-            border-top: 1px solid #f1f5f9;
-            margin-top: 10px;
-        }
-
-        .tag {
-            font-size: 11px;
-            font-weight: 600;
-            color: #2563eb;
-            background: #eff6ff;
-            padding: 4px 10px;
-            border-radius: 6px;
-        }
-
-        .btn-details {
-            font-size: 13px;
-            font-weight: 600;
-            color: #e63946;
-            text-decoration: none;
-            display: inline-flex;
-            align-items: center;
-            gap: 4px;
-            cursor: pointer;
-            transition: 0.2s;
-        }
-
-        .btn-details:hover {
-            color: #b91c1c;
-            transform: translateX(3px);
-        }
-
-        /* Modal Popup Styling */
-        .modal-overlay {
-            display: none;
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(15, 23, 42, 0.75);
-            backdrop-filter: blur(5px);
-            z-index: 2000;
-            justify-content: center;
-            align-items: center;
-        }
-
-        .modal-box {
-            background: #ffffff;
-            width: 90%;
-            max-width: 420px;
-            padding: 30px;
-            border-radius: 20px;
-            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
-            position: relative;
-        }
-
-        .close-btn {
-            position: absolute;
-            top: 15px;
-            right: 20px;
-            font-size: 24px;
-            color: #64748b;
-            cursor: pointer;
-        }
-
-        .form-group {
-            margin-bottom: 15px;
-            text-align: left;
-        }
-
-        .form-group label {
-            display: block;
-            font-size: 12px;
-            font-weight: 600;
-            color: #334155;
-            margin-bottom: 5px;
-        }
-
-        .form-group input, .form-group select {
-            width: 100%;
-            padding: 10px 12px;
-            border: 1px solid #cbd5e1;
-            border-radius: 8px;
-            font-size: 14px;
-            outline: none;
-        }
-
-        .submit-btn {
-            width: 100%;
-            background: #e63946;
-            color: #ffffff;
-            border: none;
-            padding: 12px;
-            border-radius: 8px;
-            font-size: 15px;
-            font-weight: 600;
-            cursor: pointer;
-            margin-top: 10px;
-        }
-
-        /* Mobile Modal Responsive Fix */
-.modal-overlay {
-    padding: 15px;
-    overflow-y: auto;
-}
-
-.modal-box {
-    width: 100%;
-    max-width: 420px;
-    max-height: 90vh;
-    overflow-y: auto;
-    margin: auto;
-}
-
-@media (max-width: 480px) {
-    .modal-box {
-        padding: 22px 18px;
-        border-radius: 15px;
+    .top-badge {
+      background: rgba(245, 158, 11, 0.18);
+      color: #fbbf24;
+      font-weight: 700;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      letter-spacing: 0.4px;
+      margin-right: 8px;
     }
 
-    .modal-box h2 {
-        font-size: 18px !important;
+    .top-bar-links {
+      display: flex;
+      gap: 20px;
+      font-size: 12.5px;
+      color: #cbd5e1;
     }
 
-    .modal-box p {
-        font-size: 12px !important;
+    /* ================= STICKY NAVBAR ================= */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
     }
 
-    .form-group input,
-    .form-group select {
-        font-size: 16px;
-        padding: 12px;
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 74px;
+      gap: 12px;
     }
 
-    .submit-btn {
-        padding: 13px;
-    }
-}
-
-
-        /* Why Choose Us Highlights Bar Styling */
-.highlights-bar {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    max-width: 1150px;
-    margin: 0 auto 40px auto;
-    background: #ffffff;
-    padding: 20px;
-    border-radius: 16px;
-    box-shadow: 0 4px 15px rgba(0, 50, 100, 0.05);
-    border: 1px solid rgba(22, 140, 255, 0.1);
-}
-
-.highlight-item {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    text-align: left;
-    padding: 10px;
-}
-
-.hl-icon {
-    font-size: 28px;
-    background: #eff6ff;
-    width: 50px;
-    height: 50px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 12px;
-}
-
-.highlight-item h4 {
-    font-size: 14px;
-    color: #0f172a;
-    font-weight: 700;
-    margin-bottom: 2px;
-}
-
-.highlight-item p {
-    font-size: 12px;
-    color: #64748b;
-    margin: 0;
-}
-
-/* ===== COMPLETE MOBILE RESPONSIVE FIX ===== */
-
-@media (max-width: 768px) {
-
-    /* Navbar */
-    .navbar {
-        width: calc(100% - 20px);
-        max-width: 100%;
-        height: auto;
-        min-height: 65px;
-        padding: 10px 14px;
-        justify-content: space-between;
-        flex-wrap: wrap;
-        gap: 0;
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
     }
 
-    .nav-brand {
-        flex: 1;
-        min-width: 0;
-        gap: 8px;
+    .brand img {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      object-fit: cover;
+      border: 2px solid var(--primary);
+      flex-shrink: 0;
     }
 
-    .nav-logo {
-        width: 40px;
-        height: 40px;
-        flex-shrink: 0;
+    .brand-title {
+      font-size: 16.5px;
+      font-weight: 800;
+      color: var(--navy-950);
+      line-height: 1.15;
     }
 
-    .brand-name {
-        font-size: 13px;
+    .brand-sub {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      font-weight: 500;
     }
 
-    .menu-toggle {
-        display: block;
-        flex-shrink: 0;
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 28px;
     }
 
-    /* Right Side Navigation Drawer */
-    .nav-links {
-        display: flex;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 8px;
-        position: fixed;
-        top: 75px;
-        right: -280px;
-        width: 250px;
-        max-width: calc(100vw - 30px);
-        padding: 20px;
-        background: #0f172a;
-        border-radius: 15px;
-        box-shadow: 0 8px 25px rgba(0,0,0,0.4);
-        transition: right 0.3s ease;
-        z-index: 1001;
+    .nav-menu a {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      transition: color 0.2s;
+      position: relative;
     }
 
-    .navbar.menu-open .nav-links {
-        right: 10px;
+    .nav-menu a:hover,
+    .nav-menu a.active {
+      color: var(--primary);
     }
 
-    .nav-links a {
-        display: block;
-        text-align: center;
-        padding: 12px;
-        font-size: 15px;
+    .nav-menu .drawer-cta {
+      display: none;
     }
 
-    /* Hero Section */
-    .courses-hero {
-        padding: 45px 15px;
+    .nav-cta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
     }
 
-    .courses-hero h1 {
-        font-size: 25px;
-        line-height: 1.3;
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 22px;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 14.5px;
+      cursor: pointer;
+      transition: all 0.22s ease;
+      border: none;
+      font-family: inherit;
+      white-space: nowrap;
     }
 
-    .courses-hero p {
-        font-size: 13px;
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 8px 20px rgba(29, 78, 216, 0.24);
     }
 
-    /* Programs Section */
-    .programs-section {
-        padding: 35px 15px;
+    .btn-primary:hover {
+      background: var(--primary-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 24px rgba(29, 78, 216, 0.32);
     }
 
-    .section-title {
-        font-size: 21px;
-        line-height: 1.4;
-        margin-bottom: 25px;
+    .mobile-toggle {
+      display: none;
+      width: 40px;
+      height: 40px;
+      background: var(--bg-main);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      cursor: pointer;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      padding: 0;
+      transition: background 0.2s, border-color 0.2s;
     }
 
-    /* Course Grid */
+    .mobile-toggle:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .mobile-toggle span {
+      display: block;
+      width: 20px;
+      height: 2px;
+      background: var(--navy-950);
+      border-radius: 2px;
+      transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.2s ease;
+      transform-origin: center;
+    }
+
+    .mobile-toggle.active span:nth-child(1) {
+      transform: translateY(7px) rotate(45deg);
+    }
+
+    .mobile-toggle.active span:nth-child(2) {
+      opacity: 0;
+      transform: scaleX(0);
+    }
+
+    .mobile-toggle.active span:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+
+    /* ================= ANIMATED BANNER ================= */
+    .page-banner {
+      position: relative;
+      padding: 58px 0;
+      background:
+        radial-gradient(circle at 85% 25%, rgba(29, 78, 216, 0.24), transparent 48%),
+        linear-gradient(135deg, var(--navy-950) 0%, var(--navy-800) 100%);
+      color: #ffffff;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      overflow: hidden;
+      isolation: isolate;
+    }
+
+    .page-banner::before {
+      content: "";
+      position: absolute;
+      width: 320px;
+      height: 320px;
+      right: -60px;
+      top: -90px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(96, 165, 250, 0.22), transparent 70%);
+      animation: bannerOrbFloat 6s ease-in-out infinite alternate;
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    @keyframes bannerOrbFloat {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(-24px, 18px) scale(1.12); }
+    }
+
+    .banner-anim {
+      opacity: 0;
+      transform: translateY(16px);
+      animation: bannerFadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .banner-anim.delay-1 { animation-delay: 0.1s; }
+    .banner-anim.delay-2 { animation-delay: 0.2s; }
+
+    @keyframes bannerFadeUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .page-banner .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.4px;
+      color: #fbbf24;
+      margin-bottom: 10px;
+    }
+
+    .page-banner h1 {
+      font-size: clamp(28px, 4.2vw, 44px);
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 10px;
+    }
+
+    .page-banner h1 span {
+      color: #60a5fa;
+    }
+
+    .page-banner p {
+      font-size: 15.5px;
+      color: #cbd5e1;
+      max-width: 640px;
+    }
+
+    .banner-line {
+      width: 84px;
+      height: 3px;
+      margin-top: 18px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #fbbf24, #60a5fa);
+      transform-origin: left;
+      animation: bannerLineGrow 0.8s ease 0.25s both;
+    }
+
+    @keyframes bannerLineGrow {
+      from { transform: scaleX(0); opacity: 0; }
+      to { transform: scaleX(1); opacity: 1; }
+    }
+
+    /* ================= SECTIONS ================= */
+    .section {
+      padding: 72px 0;
+    }
+
+    .section-alt {
+      background: var(--bg-white);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto 44px;
+    }
+
+    .section-head .eyebrow {
+      display: inline-block;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.4px;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(25px, 3.4vw, 34px);
+      color: var(--navy-950);
+      margin-bottom: 8px;
+    }
+
+    .section-head p {
+      color: var(--text-muted);
+      font-size: 15px;
+    }
+
+   /* ================= CLASSIC COURSE CARDS ================= */
     .course-grid {
-        display: grid;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .course-classic-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .course-classic-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+      border-color: #93c5fd;
+    }
+
+    .classic-top-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .classic-main-info {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .classic-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--primary-soft), #dbeafe);
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      flex-shrink: 0;
+    }
+
+    .classic-text h3 {
+      font-size: 18.5px;
+      color: var(--navy-950);
+      margin-bottom: 5px;
+    }
+
+    .classic-text p {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .classic-badge {
+      background: var(--accent-soft);
+      color: #b45309;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .classic-rating {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 10px 0 12px;
+      font-size: 12.5px;
+    }
+
+    .classic-rating-text {
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .classic-features {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin: 6px 0 16px;
+      font-size: 13px;
+      color: var(--navy-800);
+      background: var(--bg-main);
+      padding: 11px 14px;
+      border-radius: 10px;
+      border-left: 3px solid var(--primary);
+    }
+
+    .classic-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    .classic-tag {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--primary-soft);
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    .classic-enquire-btn {
+      background: none;
+      border: none;
+      padding: 0;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--primary);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: transform 0.2s ease, color 0.2s ease;
+    }
+
+    .classic-enquire-btn:hover {
+      color: var(--primary-hover);
+      transform: translateX(3px);
+    }
+
+    @media (max-width: 768px) {
+      .course-grid {
         grid-template-columns: 1fr;
-        width: 100%;
-        max-width: 450px;
         gap: 18px;
-        margin: 0 auto;
-    }
+      }
 
-    /* Course Cards */
-    .course-card {
-        width: 100%;
-        min-width: 0;
+      .course-classic-card {
         padding: 20px 16px;
-        border-radius: 15px;
-    }
+      }
 
-    .course-card-top {
-        gap: 12px;
-    }
-
-    .course-icon {
-        min-width: 48px;
-        width: 48px;
-        height: 48px;
-        font-size: 23px;
-    }
-
-    .course-info {
-        min-width: 0;
-    }
-
-    .course-info h3 {
-        font-size: 16px;
-        padding-right: 0;
-    }
-
-    .course-info p {
-        font-size: 12px;
-    }
-
-    .card-badge {
-        position: static;
-        display: inline-block;
-        align-self: flex-end;
-        margin-bottom: 12px;
-        font-size: 10px;
-    }
-
-    .course-rating {
-        flex-wrap: wrap;
-    }
-
-    .course-features {
-        font-size: 12px;
-        padding: 10px;
-    }
-
-    .course-card-bottom {
+      .classic-top-row {
+        flex-direction: column-reverse;
         gap: 10px;
-        flex-wrap: wrap;
-    }
+      }
 
-    .tag {
-        font-size: 10px;
-    }
+      .classic-main-info {
+        gap: 12px;
+      }
 
-    .btn-details {
-        font-size: 12px;
+      .classic-icon {
+        width: 46px;
+        height: 46px;
+        font-size: 21px;
+      }
     }
 
     /* Highlights Bar */
-    .highlights-bar {
+    .highlights-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .highlight-card {
+      background: var(--bg-main);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+    }
+
+    .highlight-card:hover {
+      transform: translateY(-4px);
+      border-color: #93c5fd;
+      background: var(--bg-white);
+    }
+
+    .highlight-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: var(--primary-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+
+    .highlight-card h4 {
+      font-size: 16px;
+      color: var(--navy-950);
+      margin-bottom: 3px;
+    }
+
+    .highlight-card p {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    /* ================= MULTI-COLUMN FOOTER ================= */
+    .footer {
+      background: var(--navy-950);
+      color: #cbd5e1;
+      padding: 60px 0 24px;
+      margin-top: 20px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+      gap: 36px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer h4 {
+      color: #ffffff;
+      font-size: 16px;
+      margin-bottom: 16px;
+    }
+
+    .footer p, .footer li {
+      font-size: 14px;
+      color: #94a3b8;
+      margin-bottom: 10px;
+      list-style: none;
+    }
+
+    .footer a:hover {
+      color: #ffffff;
+    }
+
+    .footer-bottom {
+      padding-top: 22px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 13px;
+      color: #94a3b8;
+    }
+
+    /* ================= ADMISSION & DEMO MODAL ================= */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(9, 17, 36, 0.68);
+      backdrop-filter: blur(6px);
+      z-index: 2000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-overlay.open {
+      display: flex;
+    }
+
+    .admission-modal {
+      background: #ffffff;
+      width: 100%;
+      max-width: 520px;
+      border-radius: 20px;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.3);
+      overflow: hidden;
+      animation: modalPop 0.25s ease-out;
+      max-height: 92vh;
+      overflow-y: auto;
+    }
+
+    @keyframes modalPop {
+      from { opacity: 0; transform: scale(0.95) translateY(10px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+
+    .modal-header {
+      background: linear-gradient(135deg, var(--navy-950), var(--primary));
+      color: #ffffff;
+      padding: 22px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .modal-header h3 {
+      font-size: 20px;
+      margin-bottom: 4px;
+    }
+
+    .modal-header p {
+      font-size: 13px;
+      color: #dbeafe;
+    }
+
+    .modal-close {
+      background: rgba(255, 255, 255, 0.15);
+      border: none;
+      color: #ffffff;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      font-size: 20px;
+      line-height: 1;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .modal-close:hover {
+      background: rgba(255, 255, 255, 0.28);
+    }
+
+    .admission-form {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .form-group label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--navy-900);
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1.5px solid var(--border);
+      border-radius: 9px;
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--text-main);
+      background: #ffffff;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.12);
+    }
+
+    .form-status {
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 10px 12px;
+      border-radius: 8px;
+      display: none;
+    }
+
+    .form-status.success {
+      display: block;
+      background: #dcfce7;
+      color: #166534;
+      border: 1px solid #86efac;
+    }
+
+    .form-status.error {
+      display: block;
+      background: #fee2e2;
+      color: #991b1b;
+      border: 1px solid #fca5a5;
+    }
+
+    /* ================= FLOATING WHATSAPP ICON BUTTON ================= */
+    .wa-btn {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 999;
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: #16a34a;
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 25px rgba(22, 163, 74, 0.35);
+      transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .wa-btn:hover {
+      background: #15803d;
+      transform: translateY(-3px) scale(1.04);
+      box-shadow: 0 14px 30px rgba(22, 163, 74, 0.45);
+    }
+
+    .wa-btn svg {
+      width: 28px;
+      height: 28px;
+      fill: currentColor;
+    }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 1024px) {
+      .highlights-grid {
         grid-template-columns: 1fr;
-        gap: 10px;
-        padding: 15px;
-        margin: 0 15px 30px;
+      }
+
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
     }
 
-    .highlight-item {
-        gap: 10px;
-        padding: 8px;
-    }
-}
+    @media (max-width: 768px) {
+      .top-bar-links {
+        display: none;
+      }
 
-/* Very Small Mobile Screens */
-@media (max-width: 380px) {
+      .container {
+        padding: 0 14px;
+      }
 
-    .courses-hero h1 {
-        font-size: 21px;
-    }
-
-    .section-title {
-        font-size: 18px;
-    }
-
-    .course-card {
-        padding: 16px 12px;
-    }
-
-    .course-info h3 {
-        font-size: 14px;
-    }
-
-    .course-card-bottom {
-        align-items: flex-start;
-    }
-}
-
-/* Prevent Horizontal Scrolling */
-html, body {
-    max-width: 100%;
-    overflow-x: hidden;
-}
-        
- footer {
-            background: #0f172a;
-            color: #94a3b8;
-            text-align: center;
-            padding: 20px;
-            font-size: 13px;
-            margin-top: 50px;
-        }
-        
-        /* ===== SAME NAVBAR FOR ALL PAGES ===== */
-
-.navbar {
-    position: fixed;
-    top: 1px;
-    left: 50%;
-    transform: translateX(-50%);
-    width: calc(100% - 30px);
-    max-width: 1370px;
-    height: 65px;
-    background: rgba(15, 23, 42, 0.95);
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 0 20px;
-    z-index: 1000;
-    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
-    border-radius: 20px;
-    backdrop-filter: blur(10px);
-    border: 1px solid rgba(255,255,255,0.12);
-}
-
-.nav-brand {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-}
-
-.nav-logo {
-    height: 42px;
-    width: 42px;
-    border-radius: 50%;
-    object-fit: cover;
-}
-
-.brand-text {
-    display: flex;
-    flex-direction: column;
-}
-
-.brand-name {
-    color: #fff;
-    font-weight: 700;
-    font-size: 15px;
-    letter-spacing: 0.5px;
-}
-
-.brand-subtitle {
-    font-size: 10px;
-    color: #fff;
-    letter-spacing: 1px;
-}
-
-.nav-links {
-    display: flex;
-    gap: 8px;
-    align-items: center;
-}
-
-.nav-links a {
-    color: #e2e8f0;
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: 500;
-    padding: 8px 18px;
-    border-radius: 20px;
-    transition: all 0.3s ease;
-}
-
-.nav-links a:hover {
-    background: rgba(255,255,255,0.1);
-    color: white;
-}
-
-.nav-links a.active {
-    background: #e63946;
-    color: white;
-    font-weight: 600;
-}
-
-/* Hamburger */
-.menu-toggle {
-    display: none;
-    background: transparent;
-    border: none;
-    cursor: pointer;
-    padding: 8px;
-}
-
-.menu-toggle span {
-    display: block;
-    width: 25px;
-    height: 3px;
-    margin: 5px 0;
-    background: white;
-    border-radius: 5px;
-    transition: 0.3s;
-}
-
-/* Hamburger to Close */
-.menu-toggle.active span:nth-child(1) {
-    transform: translateY(8px) rotate(45deg);
-}
-
-.menu-toggle.active span:nth-child(2) {
-    opacity: 0;
-}
-
-.menu-toggle.active span:nth-child(3) {
-    transform: translateY(-8px) rotate(-45deg);
-}
-
-/* Mobile Navbar */
-@media (max-width: 768px) {
-
-    .navbar {
-        width: calc(100% - 20px);
-        height: 65px;
-        padding: 8px 12px;
-    }
-
-    .nav-brand {
+      .nav-wrap {
+        height: 68px;
         gap: 8px;
-        min-width: 0;
-    }
+      }
 
-    .nav-logo {
+      .brand {
+        gap: 8px;
+      }
+
+      .brand img {
         width: 38px;
         height: 38px;
-        flex-shrink: 0;
-    }
+        border-radius: 10px;
+      }
 
-    .brand-name {
-        font-size: 12px;
-        letter-spacing: 0;
-    }
+      .brand-title {
+        font-size: 13.5px;
+      }
 
-    .brand-subtitle {
-        font-size: 9px;
-        letter-spacing: 0;
-    }
+      .brand-sub {
+        font-size: 10px;
+      }
 
-    .menu-toggle {
-        display: block;
-        flex-shrink: 0;
-        z-index: 1002;
-    }
+      .nav-cta {
+        gap: 8px;
+      }
 
-    .nav-links {
+      .nav-cta .btn-primary {
+        padding: 8px 13px;
+        font-size: 12.5px;
+        border-radius: 8px;
+        white-space: nowrap;
+        box-shadow: 0 4px 12px rgba(29, 78, 216, 0.22);
+      }
+
+      .mobile-toggle {
         display: flex;
+      }
+
+      .nav-menu {
         position: fixed;
-        top: 75px;
-        right: -280px;
-        width: 250px;
-        max-width: calc(100vw - 30px);
-        padding: 20px;
+        top: 68px;
+        left: 0;
+        right: 0;
+        background: rgba(255, 255, 255, 0.98);
+        backdrop-filter: blur(14px);
         flex-direction: column;
         align-items: stretch;
-        gap: 8px;
-        background: #0f172a;
-        border-radius: 15px;
-        box-shadow: 0 8px 25px rgba(0,0,0,0.4);
-        transition: right 0.3s ease;
-        z-index: 1001;
-    }
-
-    .navbar.menu-open .nav-links {
-        right: 10px;
-    }
-
-    .nav-links a {
-        display: block;
-        text-align: center;
-        padding: 13px;
-        font-size: 15px;
-    }
-}
-
-@media (max-width: 380px) {
-    .brand-name {
-        font-size: 11px;
-    }
-}
-/* COURSES HERO ANIMATION */
-
-@keyframes heroFadeUp {
-    0% {
+        padding: 16px 20px 24px;
+        gap: 6px;
+        border-bottom: 1px solid var(--border);
+        box-shadow: 0 18px 36px rgba(15, 23, 42, 0.14);
         opacity: 0;
-        transform: translateY(35px);
-    }
+        visibility: hidden;
+        transform: translateY(-14px);
+        transition: opacity 0.28s ease, transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.28s;
+      }
 
-    100% {
+      .nav-menu.open {
         opacity: 1;
+        visibility: visible;
         transform: translateY(0);
-    }
-}
+      }
 
-/* Hero Heading */
-.courses-hero h1 {
-    animation: heroFadeUp 0.9s ease both;
-}
-
-/* Hero Paragraph */
-.courses-hero p {
-    animation: heroFadeUp 1s ease 0.25s both;
-}
-
-/* Hero Divider */
-.courses-hero .hero-divider {
-    animation: dividerAnimation 1s ease 0.6s both;
-}
-
-@keyframes dividerAnimation {
-    from {
-        width: 0;
+      .nav-menu a {
+        padding: 11px 14px;
+        border-radius: 10px;
+        font-size: 15px;
         opacity: 0;
-    }
+        transform: translateX(-10px);
+        transition: opacity 0.25s ease, transform 0.25s ease, background 0.2s, color 0.2s;
+      }
 
-    to {
-        width: 100px;
+      .nav-menu.open a {
         opacity: 1;
+        transform: translateX(0);
+      }
+
+      .nav-menu.open a:nth-child(1) { transition-delay: 0.04s; }
+      .nav-menu.open a:nth-child(2) { transition-delay: 0.08s; }
+      .nav-menu.open a:nth-child(3) { transition-delay: 0.12s; }
+      .nav-menu.open a:nth-child(4) { transition-delay: 0.16s; }
+      .nav-menu.open a:nth-child(5) { transition-delay: 0.20s; }
+
+      .nav-menu a:hover,
+      .nav-menu a.active {
+        background: var(--primary-soft);
+      }
+
+      .nav-menu .drawer-cta {
+        display: flex;
+        margin-top: 8px;
+        width: 100%;
+      }
+
+      .page-banner {
+        padding: 42px 0;
+      }
+
+      .course-grid,
+      .footer-grid,
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+
+      .course-top {
+        flex-direction: column-reverse;
+      }
     }
-}
 
-/* Mobile Accessibility */
-@media (prefers-reduced-motion: reduce) {
-    .courses-hero h1,
-    .courses-hero p,
-    .courses-hero .hero-divider {
-        animation: none;
-        opacity: 1;
-        transform: none;
+    @media (max-width: 390px) {
+      .brand-title {
+        font-size: 12px;
+      }
+
+      .brand-sub {
+        display: none;
+      }
     }
-}
-<!--footer-->
-  .simple-footer {
-    background-color: #0b1020;
-    color: #e2e8f0;
-    padding: 24px 20px 14px;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  }
 
-  .simple-footer-top {
-    max-width: 1120px;
-    margin: 0 auto 18px;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: center;
-    gap: 18px;
-  }
-
-  .simple-brand {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-  }
-
-  .simple-logo {
-    width: 36px;
-    height: 36px;
-    border-radius: 50%;
-    object-fit: cover;
-    background: #ffffff;
-  }
-
-  .simple-brand h3 {
-    margin: 0;
-    font-size: 15px;
-    font-weight: 700;
-    color: #ffffff;
-  }
-
-  .simple-brand p {
-    margin: 2px 0 0;
-    font-size: 12px;
-    color: #94a3b8;
-  }
-
-  .simple-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 16px;
-  }
-
-  .simple-links a {
-    color: #cbd5e1;
-    text-decoration: none;
-    font-size: 13.5px;
-  }
-
-  .simple-links a:hover {
-    color: #60a5fa;
-  }
-
-  .simple-contact {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 13px;
-    color: #cbd5e1;
-  }
-
-  .simple-contact a {
-    color: #e2e8f0;
-    text-decoration: none;
-  }
-
-  .simple-contact a:hover {
-    color: #60a5fa;
-  }
-
-  .simple-footer-bottom {
-    max-width: 1120px;
-    margin: 0 auto;
-    padding-top: 12px;
-    padding-right: 54px;
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: 10px;
-    font-size: 12px;
-    color: #94a3b8;
-  }
-
-  @media (max-width: 768px) {
-    .simple-footer-top,
-    .simple-footer-bottom {
-      flex-direction: column;
-      align-items: flex-start;
-      padding-right: 0;
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
     }
-  }
-    </style>
+  </style>
 </head>
 <body>
 
-    <!-- Responsive Floating Navbar -->
-<nav class="navbar">
-    <div class="nav-brand">
-        <img src="logo.jpeg" alt="Logo" class="nav-logo">
-        <div class="brand-text">
-            <span class="brand-name">MAA SCIENCE CLASSES</span>
-            <span class="brand-subtitle">Mashrak, Saran, Bihar</span>
-        </div>
+  <!-- Top Announcement Strip -->
+  <div class="top-bar">
+    <div class="top-bar-inner">
+      <div>
+        <span class="top-badge">ADMISSIONS OPEN</span>
+        New Batches for Class 9th, 10th, 11th &amp; 12th (Science) Started!
+      </div>
+      <div class="top-bar-links">
+        <span>📍 Mashrak, Saran, Bihar</span>
+        <a href="tel:+919065586262">📞 +91 9065586262</a>
+      </div>
     </div>
+  </div>
 
-    <button class="menu-toggle"
-            id="menuToggle"
-            aria-label="Open navigation menu"
-            aria-expanded="false"
-            aria-controls="navLinks">
-        <span></span>
-        <span></span>
-        <span></span>
-    </button>
+  <!-- Sticky Header -->
+  <header class="header">
+    <div class="container nav-wrap">
+      <a href="/" class="brand">
+        <img src="logo.jpeg" alt="Maa Science Classes Logo" />
+        <div>
+          <div class="brand-title">MAA SCIENCE CLASSES</div>
+          <div class="brand-sub">Mashrak, Saran • Bihar </div>
+        </div>
+      </a>
 
-    <div class="nav-links" id="navLinks">
+      <nav class="nav-menu" id="navMenu">
         <a href="/">Home</a>
         <a href="/about">About</a>
         <a href="/courses" class="active">Courses</a>
-        <a href="/contact">Contact</a>
         <a href="/result">Test Result</a>
-    </div>
-</nav>
+        <a href="/contact">Contact</a>
+        <button type="button" class="btn btn-primary drawer-cta open-admission-btn" data-type="New Admission">
+          Enroll Now &rarr;
+        </button>
+      </nav>
 
-    <!-- Courses Hero Banner -->
-    <section class="courses-hero">
-        <h1>OUR <span>COMPREHENSIVE</span> COURSES</h1>
-        <p>Expert coaching programs designed for success in school, board examinations, and strong science foundations.</p>
-        <div class="hero-divider"></div>
-    </section>
-
-    <!-- Explore Academic Programs Section -->
-    <section class="programs-section">
-        <h2 class="section-title">EXPLORE OUR ACADEMIC PROGRAMS</h2>
-        
-        <div class="course-grid">
-            <!-- Class 9 -->
-            <div class="course-card">
-                <div class="card-badge">⚡ Only 5 Seats Left</div>
-                <div class="course-card-top">
-                    <div class="course-icon">📚</div>
-                    <div class="course-info">
-                        <h3>Class 9th Foundation</h3>
-                        <p>Strong fundamental concepts in Physics, Chemistry, Biology, and Mathematics.</p>
-                    </div>
-                </div>
-                <div class="course-rating">
-                    <span>⭐⭐⭐⭐⭐</span>
-                    <span class="rating-text">4.9 (120+ Students)</span>
-                </div>
-                <div class="course-features">
-                    <span>✔ NCERT + Reference Books</span>
-                    <span>✔ Weekly Practice Tests</span>
-                    <span>✔ Basic Concept Building</span>
-                </div>
-                <div class="course-card-bottom">
-                    <span class="tag">Duration: 1 Year</span>
-                    <a href="javascript:void(0);" onclick="openModal('Class 9th Foundation')" class="btn-details">Enquire Now →</a>
-                </div>
-            </div>
-
-            <!-- Class 10 -->
-            <div class="course-card">
-                <div class="card-badge">⚡ Filling Fast</div>
-                <div class="course-card-top">
-                    <div class="course-icon">🎯</div>
-                    <div class="course-info">
-                        <h3>Class 10th Board Special</h3>
-                        <p>Complete board exam preparation with regular test series and revision notes.</p>
-                    </div>
-                </div>
-                <div class="course-rating">
-                    <span>⭐⭐⭐⭐⭐</span>
-                    <span class="rating-text">4.9 (150+ Students)</span>
-                </div>
-                <div class="course-features">
-                    <span>✔ 10 Years Board Papers Solving</span>
-                    <span>✔ Special Doubt Sessions</span>
-                    <span>✔ Chapter-wise Mock Tests</span>
-                </div>
-                <div class="course-card-bottom">
-                    <span class="tag">Board Focused</span>
-                    <a href="javascript:void(0);" onclick="openModal('Class 10th Board Special')" class="btn-details">Enquire Now →</a>
-                </div>
-            </div>
-
-            <!-- Class 11 -->
-            <div class="course-card">
-                <div class="card-badge">⚡ Limited Seats</div>
-                <div class="course-card-top">
-                    <div class="course-icon">🔬</div>
-                    <div class="course-info">
-                        <h3>Class 11th Science</h3>
-                        <p>In-depth conceptual learning for Physics, Chemistry, Math, and Biology streams.</p>
-                    </div>
-                </div>
-                <div class="course-rating">
-                    <span>⭐⭐⭐⭐⭐</span>
-                    <span class="rating-text">4.8 (90+ Students)</span>
-                </div>
-                <div class="course-features">
-                    <span>✔ Advanced Numerical Practice</span>
-                    <span>✔ Strong Base for JEE / NEET</span>
-                    <span>✔ Regular Lab Guidance</span>
-                </div>
-                <div class="course-card-bottom">
-                    <span class="tag">PCM / PCB</span>
-                    <a href="javascript:void(0);" onclick="openModal('Class 11th Science')" class="btn-details">Enquire Now →</a>
-                </div>
-            </div>
-
-            <!-- Class 12 -->
-            <div class="course-card">
-                <div class="card-badge">⚡ Limited Seats</div>
-                <div class="course-card-top">
-                    <div class="course-icon">🎓</div>
-                    <div class="course-info">
-                        <h3>Class 12th Board & Entrance</h3>
-                        <p>Advanced coaching focused on top board scores and competitive readiness.</p>
-                    </div>
-                </div>
-                <div class="course-rating">
-                    <span>⭐⭐⭐⭐⭐</span>
-                    <span class="rating-text">5.0 (200+ Students)</span>
-                </div>
-                <div class="course-features">
-                    <span>✔ Complete Syllabus Revision</span>
-                    <span>✔ Sample Paper Practice</span>
-                    <span>✔ Career Guidance & Mentorship</span>
-                </div>
-                <div class="course-card-bottom">
-                    <span class="tag">Target 90%+</span>
-                    <a href="javascript:void(0);" onclick="openModal('Class 12th Board & Entrance')" class="btn-details">Enquire Now →</a>
-                </div>
-            </div>
-            <!-- Class 12 Arts -->
-            <div class="course-card">
-                <div class="card-badge">⚡ Limited Seats</div>
-                <div class="course-card-top">
-                    <div class="course-icon">🏅</div>
-                    <div class="course-info">
-                        <h3>Class 12th Arts</h3>
-                        <p>Comprehensive coaching for humanities, history, political science, geography, and board exam preparation.</p>
-                    </div>
-                </div>
-                <div class="course-rating">
-                    <span>⭐⭐⭐⭐</span>
-                    <span class="rating-text">4.5 (100+ Students)</span>
-                </div>
-                <div class="course-features">
-                    <span>✔ Complete Board Syllabus Coverage</span>
-                    <span>✔ Answer Writing Practice & Notes</span>
-                    <span>✔ Regular Chapter Test</span>
-                </div>
-                <div class="course-card-bottom">
-                    <span class="tag">Target 90%+</span>
-                    <a href="javascript:void(0);" onclick="openModal('Class 12th Arts')" class="btn-details">Enquire Now →</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Enquiry Modal Popup -->
-    <div id="enquiryModal" class="modal-overlay">
-        <div class="modal-box">
-            <span class="close-btn" onclick="closeModal()">&times;</span>
-            <h2 style="font-size: 20px; color: #0f172a; margin-bottom: 5px;">Quick Course Enquiry</h2>
-            <p style="font-size: 13px; color: #64748b; margin-bottom: 20px;">Fill out the details below and we will contact you shortly.</p>
-            
-           <form action="https://formspree.io/f/moeepbrp" method="POST">
-    <div class="form-group">
-        <label>Your Name</label>
-        <input type="text" name="name" placeholder="Enter your full name" required>
-    </div>
-    <div class="form-group">
-        <label>Phone Number</label>
-        <input type="tel" name="phone" placeholder="Enter your mobile number" required>
-    </div>
-    <div class="form-group">
-        <label>Your Address</label>
-        <input type="text" name="Address" placeholder="Enter your Address" required>
-    </div>
-    <div class="form-group">
-        <label>Selected Course</label>
-        <select id="selectedCourse" name="course">
-            <option>Class 9th Foundation</option>
-            <option>Class 10th Board Special</option>
-            <option>Class 11th Science</option>
-            <option>Class 12th Board & Entrance</option>
-            <option>Class 12th Arts</option>
-        </select>
-    </div>
-    <button type="submit" class="submit-btn">Submit Enquiry</button>
-</form>
-        </div>
-    </div>
-
-  
-    <!-- Why Choose Us / Key Highlights Bar -->
-    <div class="highlights-bar">
-        <div class="highlight-item">
-            <span class="hl-icon">👨‍🏫</span>
-            <div>
-                <h4>Expert Faculty</h4>
-                <p>Experienced & dedicated teachers</p>
-            </div>
-        </div>
-        <div class="highlight-item">
-            <span class="hl-icon">📝</span>
-            <div>
-                <h4>Regular Tests</h4>
-                <p>Weekly practice & mock exams</p>
-            </div>
-        </div>
-        <div class="highlight-item">
-            <span class="hl-icon">💡</span>
-            <div>
-                <h4>Doubt Sessions</h4>
-                <p>Personal attention to every student</p>
-            </div>
-        </div>
-    </div>
-</section>
-
- <!-- Footer -->
-    <footer class="simple-footer">
-  <div class="simple-footer-top">
-    <div class="simple-brand">
-      <img src="logo.jpeg" alt="Maa Science Classes" class="simple-logo" />
-      <div>
-        <h3>MAA SCIENCE CLASSES</h3>
-        <p>Mashrak, Saran, Bihar</p>
+      <div class="nav-cta">
+        <button type="button" class="btn btn-primary open-admission-btn" data-type="New Admission">
+          Enroll Now
+        </button>
+        <button
+          type="button"
+          class="mobile-toggle"
+          id="menuBtn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
       </div>
     </div>
+  </header>
 
-    <div class="simple-links">
-      <a href="/">Home</a>
-      <a href="/about">About</a>
-      <a href="/courses">Courses</a>
-      <a href="/result">Test Result</a>
-      <a href="/contact">Contact</a>
+  <!-- Animated Banner -->
+  <section class="page-banner">
+    <div class="container">
+      <span class="eyebrow banner-anim">Academic Programs</span>
+      <h1 class="banner-anim delay-1">Our <span>Comprehensive</span> Courses</h1>
+      <p class="banner-anim delay-2">Structured batches for board exam preparation, strong fundamentals, and regular practice.</p>
+      <div class="banner-line"></div>
     </div>
+  </section>
 
+  <!-- Courses Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Batches &amp; Classes</span>
+        <h2>Explore Our Courses</h2>
+        <p>Select a batch to enquire about timings, syllabus coverage, and admission.</p>
+      </div>
 
-    <div class="simple-contact">
-      <span>•</span>
-      <span>Mashrak, Bihar</span>
+     <div class="course-grid">
+        <!-- Class 9 -->
+        <div class="course-classic-card">
+          <div>
+            <div class="classic-top-row">
+              <div class="classic-main-info">
+                <div class="classic-icon">📚</div>
+                <div class="classic-text">
+                  <h3>Class 9th Foundation</h3>
+                  <p>Strong fundamental concepts in Physics, Chemistry, Biology, and Mathematics.</p>
+                </div>
+              </div>
+              <span class="classic-badge">⚡ Limited Seats</span>
+            </div>
+
+            <div class="classic-rating">
+              <span>⭐⭐⭐⭐⭐</span>
+              <span class="classic-rating-text">4.9 (120+ Students)</span>
+            </div>
+
+            <div class="classic-features">
+              <span>✔ NCERT + Reference Books</span>
+              <span>✔ Weekly Practice Tests</span>
+              <span>✔ Basic Concept Building</span>
+            </div>
+          </div>
+
+          <div class="classic-bottom">
+            <span class="classic-tag">Duration: 1 Year</span>
+            <button type="button" class="classic-enquire-btn course-enquire-btn" data-class="Class 9th">
+              Enquire Now &rarr;
+            </button>
+          </div>
+        </div>
+
+        <!-- Class 10 -->
+        <div class="course-classic-card">
+          <div>
+            <div class="classic-top-row">
+              <div class="classic-main-info">
+                <div class="classic-icon">🎯</div>
+                <div class="classic-text">
+                  <h3>Class 10th Board Special</h3>
+                  <p>Complete board exam preparation with regular test series and revision notes.</p>
+                </div>
+              </div>
+              <span class="classic-badge">⚡ Filling Fast</span>
+            </div>
+
+            <div class="classic-rating">
+              <span>⭐⭐⭐⭐⭐</span>
+              <span class="classic-rating-text">4.9 (150+ Students)</span>
+            </div>
+
+            <div class="classic-features">
+              <span>✔ Previous Year Papers Solving</span>
+              <span>✔ Special Doubt Sessions</span>
+              <span>✔ Chapter-wise Mock Tests</span>
+            </div>
+          </div>
+
+          <div class="classic-bottom">
+            <span class="classic-tag">Board Focused</span>
+            <button type="button" class="classic-enquire-btn course-enquire-btn" data-class="Class 10th">
+              Enquire Now &rarr;
+            </button>
+          </div>
+        </div>
+
+        <!-- Class 11 -->
+        <div class="course-classic-card">
+          <div>
+            <div class="classic-top-row">
+              <div class="classic-main-info">
+                <div class="classic-icon">🔬</div>
+                <div class="classic-text">
+                  <h3>Class 11th Science</h3>
+                  <p>In-depth conceptual learning for Physics, Chemistry, Math, and Biology streams.</p>
+                </div>
+              </div>
+              <span class="classic-badge">⚡ Limited Seats</span>
+            </div>
+
+            <div class="classic-rating">
+              <span>⭐⭐⭐⭐⭐</span>
+              <span class="classic-rating-text">4.8 (90+ Students)</span>
+            </div>
+
+            <div class="classic-features">
+              <span>✔ Numerical Practice</span>
+              <span>✔ Strong Concept Foundation</span>
+              <span>✔ Regular Doubt Guidance</span>
+            </div>
+          </div>
+
+          <div class="classic-bottom">
+            <span class="classic-tag">PCM / PCB</span>
+            <button type="button" class="classic-enquire-btn course-enquire-btn" data-class="Class 11th (PCMB)">
+              Enquire Now &rarr;
+            </button>
+          </div>
+        </div>
+
+        <!-- Class 12 Science -->
+        <div class="course-classic-card">
+          <div>
+            <div class="classic-top-row">
+              <div class="classic-main-info">
+                <div class="classic-icon">🎓</div>
+                <div class="classic-text">
+                  <h3>Class 12th Board &amp; Entrance</h3>
+                  <p>Advanced coaching focused on strong board scores and exam readiness.</p>
+                </div>
+              </div>
+              <span class="classic-badge">⚡ Target 2027</span>
+            </div>
+
+            <div class="classic-rating">
+              <span>⭐⭐⭐⭐⭐</span>
+              <span class="classic-rating-text">5.0 (200+ Students)</span>
+            </div>
+
+            <div class="classic-features">
+              <span>✔ Complete Syllabus Revision</span>
+              <span>✔ Model Paper Practice</span>
+              <span>✔ Career Guidance &amp; Mentorship</span>
+            </div>
+          </div>
+
+          <div class="classic-bottom">
+            <span class="classic-tag">Board Focus</span>
+            <button type="button" class="classic-enquire-btn course-enquire-btn" data-class="Class 12th (PCMB)">
+              Enquire Now &rarr;
+            </button>
+          </div>
+        </div>
+
+        <!-- Class 12 Arts -->
+        <div class="course-classic-card">
+          <div>
+            <div class="classic-top-row">
+              <div class="classic-main-info">
+                <div class="classic-icon">🏅</div>
+                <div class="classic-text">
+                  <h3>Class 12th Arts</h3>
+                  <p>Comprehensive coaching for humanities subjects, notes, and board exam preparation.</p>
+                </div>
+              </div>
+              <span class="classic-badge">⚡ Limited Seats</span>
+            </div>
+
+            <div class="classic-rating">
+              <span>⭐⭐⭐⭐</span>
+              <span class="classic-rating-text">4.5 (100+ Students)</span>
+            </div>
+
+            <div class="classic-features">
+              <span>✔ Complete Board Syllabus Coverage</span>
+              <span>✔ Answer Writing Practice &amp; Notes</span>
+              <span>✔ Regular Chapter Test</span>
+            </div>
+          </div>
+
+          <div class="classic-bottom">
+            <span class="classic-tag">Arts Batch</span>
+            <button type="button" class="classic-enquire-btn course-enquire-btn" data-class="Class 12th Arts">
+              Enquire Now &rarr;
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key Highlights Section -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="highlights-grid">
+        <div class="highlight-card">
+          <div class="highlight-icon">👨‍🏫</div>
+          <div>
+            <h4>Experienced Faculty</h4>
+            <p>Dedicated teaching and concept clarity.</p>
+          </div>
+        </div>
+
+        <div class="highlight-card">
+          <div class="highlight-icon">📝</div>
+          <div>
+            <h4>Regular Tests</h4>
+            <p>Weekly tests to track student progress.</p>
+          </div>
+        </div>
+
+        <div class="highlight-card">
+          <div class="highlight-icon">💡</div>
+          <div>
+            <h4>Doubt Support</h4>
+            <p>Personal guidance for every student.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>MAA SCIENCE CLASSES</h4>
+          <p>A trusted science coaching institute in Mashrak, Saran, Bihar—committed to strong academic foundations and consistent board results for Classes 9th to 12th.</p>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About Us</a></li>
+            <li><a href="/courses">Courses</a></li>
+            <li><a href="/contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Student Resources</h4>
+          <ul>
+            <li><a href="/result">Test Results</a></li>
+            <li><a href="/physics-notes">Physics Notes</a></li>
+            <li><a href="/chemistry-notes">Chemistry Notes</a></li>
+            <li><a href="/biology-notes">Biology Notes</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contact Details</h4>
+          <p>📍 Mashrak, Saran, Bihar</p>
+          <p>📞 +91 9065586262</p>
+          <p>🕒 Mon – Sat: 6:00 AM – 6:00 PM</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 MAA SCIENCE CLASSES. All Rights Reserved.</span>
+        <span>Designed &amp; Developed by Anup Kumar</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Unified Admission & Demo Modal -->
+  <div class="modal-overlay" id="admissionModal" aria-hidden="true">
+    <div class="admission-modal" role="dialog" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <div>
+          <h3 id="modalTitle">Student Admission &amp; Demo Form</h3>
+          <p>Maa Science Classes • Mashrak, Saran, Bihar</p>
+        </div>
+        <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close form">&times;</button>
+      </div>
+
+      <form class="admission-form" id="admissionForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="studentName">Student's Full Name *</label>
+            <input type="text" id="studentName" name="studentName" placeholder="Enter student's name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="fatherName">Father's Name *</label>
+            <input type="text" id="fatherName" name="fatherName" placeholder="Enter father's name" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phoneNumber">Phone / WhatsApp Number *</label>
+            <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="10-digit mobile number" pattern="[0-9]{10}" required />
+          </div>
+
+          <div class="form-group">
+            <label for="studentClass">Select Class *</label>
+            <select id="studentClass" name="studentClass" required>
+              <option value="">Choose class</option>
+              <option value="Class 12th (PCMB)">Class 12th (PCMB)</option>
+              <option value="Class 12th Arts">Class 12th Arts</option>
+              <option value="Class 11th (PCMB)">Class 11th (PCMB)</option>
+              <option value="Class 10th">Class 10th</option>
+              <option value="Class 9th">Class 9th</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="medium">Medium *</label>
+            <select id="medium" name="medium" required>
+              <option value="Hindi Medium">Hindi Medium</option>
+              <option value="English Medium">English Medium</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="applicationType">Application Type *</label>
+            <select id="applicationType" name="applicationType" required>
+              <option value="New Admission">New Admission</option>
+              <option value="Free Demo Class">Free Demo Class</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="address">Full Address (Village / Post / Block) *</label>
+          <textarea id="address" name="address" rows="2" placeholder="Enter complete address" required></textarea>
+        </div>
+
+        <div class="form-status" id="formStatus"></div>
+
+        <button type="submit" class="btn btn-primary" id="submitAdmissionBtn" style="width: 100%; padding: 13px;">
+          Submit Application
+        </button>
+      </form>
     </div>
   </div>
 
-  <div class="simple-footer-bottom">
-    <span>© 2026 MAA SCIENCE CLASSES. All Rights Reserved.</span>
-    <span>Designed by Anup Kumar</span>
-  </div>
-</footer>
+  <!-- Floating Direct WhatsApp Button -->
+  <a
+    href="https://wa.me/918797589306?text=Hello%20Maa%20Science%20Classes%2C%20I%20would%20like%20to%20enquire%20about%20admissions%20and%20batch%20timings."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="wa-btn"
+    aria-label="Chat on WhatsApp"
+    title="Chat on WhatsApp"
+  >
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path d="M16.004 2.667C8.636 2.667 2.667 8.636 2.667 16c0 2.357.614 4.656 1.78 6.683L2.56 29.44l6.94-1.82a13.27 13.27 0 0 0 6.504 1.713C23.37 29.333 29.333 23.37 29.333 16c0-7.364-5.963-13.333-13.329-13.333zm7.767 18.887c-.324.912-1.88 1.744-2.62 1.856-.668.1-1.512.14-2.44-.156-.564-.18-1.288-.42-2.212-.82-3.892-1.68-6.432-5.6-6.628-5.86-.196-.26-1.584-2.108-1.584-4.02s1-2.852 1.356-3.24c.356-.388.776-.484 1.036-.484.26 0 .52.004.748.016.24.012.56-.092.876.668.324.78 1.104 2.692 1.2 2.888.096.196.16.424.032.684-.128.26-.192.424-.384.652-.192.228-.404.508-.576.684-.192.192-.392.4-.168.784.224.384.996 1.644 2.14 2.664 1.472 1.312 2.712 1.72 3.096 1.912.384.192.608.16.832-.096.224-.256.96-1.12 1.216-1.504.256-.384.512-.32.864-.192.352.128 2.24 1.056 2.624 1.248.384.192.64.288.736.448.096.16.096.928-.228 1.84z" />
+    </svg>
+  </a>
 
-    <!--======================js code=====================-->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const menuBtn = document.getElementById("menuBtn");
+      const navMenu = document.getElementById("navMenu");
 
-    <script>
-   document.addEventListener("DOMContentLoaded", function () {
+      function closeNavMenu() {
+        if (!menuBtn || !navMenu) return;
+        navMenu.classList.remove("open");
+        menuBtn.classList.remove("active");
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.setAttribute("aria-label", "Open navigation menu");
+      }
 
-    const menuToggle = document.getElementById("menuToggle");
-    const navbar = document.querySelector(".navbar");
-
-    if (!menuToggle || !navbar) return;
-
-    function closeMenu() {
-        navbar.classList.remove("menu-open");
-        menuToggle.classList.remove("active");
-        menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.setAttribute("aria-label", "Open navigation menu");
-    }
-
-    menuToggle.addEventListener("click", function () {
-        const isOpen = navbar.classList.toggle("menu-open");
-
-        menuToggle.classList.toggle("active", isOpen);
-        menuToggle.setAttribute("aria-expanded", isOpen);
-        menuToggle.setAttribute(
-            "aria-label",
-            isOpen ? "Close navigation menu" : "Open navigation menu"
-        );
-    });
-
-    document.querySelectorAll(".nav-links a").forEach(function (link) {
-        link.addEventListener("click", closeMenu);
-    });
-
-    document.addEventListener("click", function (event) {
-        if (!navbar.contains(event.target)) {
-            closeMenu();
-        }
-    });
-
-    document.addEventListener("keydown", function (event) {
-        if (event.key === "Escape") {
-            closeMenu();
-        }
-    });
-
-});
-
-// Close menu after clicking a link
-document.querySelectorAll(".nav-links a").forEach(function(link) {
-    link.addEventListener("click", function() {
-        navbar.classList.remove("menu-open");
-        menuToggle.setAttribute("aria-expanded", "false");
-    });
-});
-
-// Open enquiry modal
-function openModal(courseName) {
-    const modal = document.getElementById("enquiryModal");
-    modal.style.display = "flex";
-    document.getElementById("selectedCourse").value = courseName;
-    document.body.style.overflow = "hidden";
-}
-
-// Close enquiry modal
-function closeModal() {
-    document.getElementById("enquiryModal").style.display = "none";
-    document.body.style.overflow = "";
-}
-
-// Close modal when clicking outside
-document.getElementById("enquiryModal").addEventListener("click", function(e) {
-    if (e.target === this) {
-        closeModal();
-    }
-});
-
-// Form submission
-document.querySelector("#enquiryModal form").addEventListener("submit", async function(e) {
-    e.preventDefault();
-
-    const form = this;
-    const submitBtn = form.querySelector(".submit-btn");
-
-    submitBtn.disabled = true;
-    submitBtn.textContent = "Submitting...";
-
-    try {
-        const response = await fetch(form.action, {
-            method: "POST",
-            body: new FormData(form),
-            headers: {
-                "Accept": "application/json"
-            }
+      if (menuBtn && navMenu) {
+        menuBtn.addEventListener("click", function (e) {
+          e.stopPropagation();
+          const isOpen = navMenu.classList.toggle("open");
+          menuBtn.classList.toggle("active", isOpen);
+          menuBtn.setAttribute("aria-expanded", String(isOpen));
+          menuBtn.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
         });
 
-        if (response.ok) {
-            alert("Thank you! Your enquiry has been submitted successfully.");
-            form.reset();
-            closeModal();
-        } else {
-            alert("Submission failed. Please try again.");
-        }
-    } catch (error) {
-        alert("Network error. Please try again.");
-    } finally {
-        submitBtn.disabled = false;
-        submitBtn.textContent = "Submit Enquiry";
-    }
-});
-</script>
+        navMenu.querySelectorAll("a, button").forEach(function (item) {
+          item.addEventListener("click", closeNavMenu);
+        });
 
+        document.addEventListener("click", function (e) {
+          if (!navMenu.contains(e.target) && !menuBtn.contains(e.target)) {
+            closeNavMenu();
+          }
+        });
+      }
+
+      const modal = document.getElementById("admissionModal");
+      const closeModalBtn = document.getElementById("closeModalBtn");
+      const admissionForm = document.getElementById("admissionForm");
+      const submitBtn = document.getElementById("submitAdmissionBtn");
+      const formStatus = document.getElementById("formStatus");
+      const appTypeSelect = document.getElementById("applicationType");
+      const classSelect = document.getElementById("studentClass");
+      const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzU9Cbd0TIp7EEUlqYNme_69dUDGJDISvu7CJDl0ESki5In64Xnlo5R_t-T-7Hacf9VLw/exec";
+
+      function openModal(type, selectedClass) {
+        if (type && appTypeSelect) appTypeSelect.value = type;
+        if (selectedClass && classSelect) classSelect.value = selectedClass;
+        formStatus.className = "form-status";
+        formStatus.textContent = "";
+        modal.classList.add("open");
+        modal.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeModal() {
+        modal.classList.remove("open");
+        modal.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+      }
+
+      document.querySelectorAll(".open-admission-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          openModal(btn.getAttribute("data-type") || "New Admission", "");
+        });
+      });
+
+      document.querySelectorAll(".course-enquire-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          openModal("Free Demo Class", btn.getAttribute("data-class") || "");
+        });
+      });
+
+      if (closeModalBtn) closeModalBtn.addEventListener("click", closeModal);
+      modal.addEventListener("click", function (e) {
+        if (e.target === modal) closeModal();
+      });
+
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") {
+          closeNavMenu();
+          if (modal.classList.contains("open")) closeModal();
+        }
+      });
+
+      admissionForm.addEventListener("submit", async function (e) {
+        e.preventDefault();
+        if (!GOOGLE_SCRIPT_URL || GOOGLE_SCRIPT_URL === "YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL") {
+          formStatus.className = "form-status success";
+          formStatus.textContent = "Form details captured! Connect your Google Sheet URL whenever you are ready.";
+          return;
+        }
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Submitting...";
+        formStatus.className = "form-status";
+
+        try {
+          await fetch(GOOGLE_SCRIPT_URL, {
+            method: "POST",
+            mode: "no-cors",
+            body: new FormData(admissionForm)
+          });
+          formStatus.className = "form-status success";
+          formStatus.textContent = "Thank you! Your application has been submitted successfully.";
+          admissionForm.reset();
+          setTimeout(closeModal, 2200);
+        } catch (error) {
+          formStatus.className = "form-status error";
+          formStatus.textContent = "Submission failed. Please check your internet connection and try again.";
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = "Submit Application";
+        }
+      });
+    });
+  </script>
 </body>
 </html>
