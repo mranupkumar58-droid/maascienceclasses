@@ -73,77 +73,144 @@
       padding: 0 20px;
     }
 
-    /* ================= PRELOADER ================= */
-    #preloader {
-      position: fixed;
-      inset: 0;
-      background: #ffffff;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      z-index: 99999;
-      transition: opacity 0.45s ease, visibility 0.45s ease;
-    }
+/* ================= FULL-SCREEN BLUR PRELOADER (NO BOX) ================= */
+#preloader {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at center, rgba(15, 23, 42, 0.72) 0%, rgba(9, 17, 36, 0.86) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  z-index: 99999;
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition: opacity 0.55s ease, visibility 0.55s ease;
+}
 
-    #preloader.hidden {
-      opacity: 0;
-      visibility: hidden;
-    }
+#preloader.hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
 
-    .preloader-logo-wrap {
-      width: 88px;
-      height: 88px;
-      border-radius: 50%;
-      padding: 4px;
-      background: linear-gradient(135deg, var(--primary), var(--accent));
-      margin-bottom: 16px;
-      animation: preloaderPulse 1.3s ease-in-out infinite alternate;
-    }
+.preloader-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 380px;
+  width: 100%;
+}
 
-    .preloader-logo-wrap img {
-      width: 100%;
-      height: 100%;
-      border-radius: 50%;
-      object-fit: cover;
-      background: #ffffff;
-    }
+.preloader-welcome {
+  font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3.2px;
+  text-transform: uppercase;
+  color: #bae6fd;
+  text-shadow: 0 2px 12px rgba(56, 189, 248, 0.35);
+  margin-bottom: 20px;
+}
 
-    .preloader-title {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 15px;
-      font-weight: 800;
-      color: var(--navy-950);
-      letter-spacing: 0.6px;
-      margin-bottom: 14px;
-    }
+.preloader-orbit-wrap {
+  position: relative;
+  width: 112px;
+  height: 112px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 18px;
+}
 
-    .preloader-bar {
-      width: 160px;
-      height: 4px;
-      background: #e2e8f0;
-      border-radius: 999px;
-      overflow: hidden;
-    }
+.preloader-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: conic-gradient(
+    from 0deg,
+    #38bdf8 0deg,
+    #3b82f6 140deg,
+    rgba(255, 255, 255, 0.06) 250deg,
+    #38bdf8 360deg
+  );
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 4px), #000 calc(100% - 3px));
+  mask: radial-gradient(farthest-side, transparent calc(100% - 4px), #000 calc(100% - 3px));
+  animation: preloaderOrbit 1.25s linear infinite;
+}
 
-    .preloader-progress {
-      width: 100%;
-      height: 100%;
-      background: var(--primary);
-      transform-origin: left;
-      animation: loadBar 1.1s ease-out forwards;
-    }
+.preloader-logo-core {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  background: #ffffff;
+  padding: 4px;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2;
+  animation: preloaderFloat 2s ease-in-out infinite;
+}
 
-    @keyframes preloaderPulse {
-      from { transform: scale(0.95); }
-      to { transform: scale(1.04); }
-    }
+.preloader-logo-core img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
 
-    @keyframes loadBar {
-      0% { transform: scaleX(0); }
-      60% { transform: scaleX(0.75); }
-      100% { transform: scaleX(1); }
-    }
+.preloader-title {
+  font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+  font-size: 18px;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 0.9px;
+  text-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+  margin-bottom: 4px;
+}
+
+.preloader-sub {
+  font-size: 12.5px;
+  color: #cbd5e1;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.preloader-track {
+  width: 200px;
+  height: 5px;
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.preloader-fill {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, #38bdf8, #60a5fa, #ffffff);
+  transform-origin: left center;
+  transform: scaleX(0.12);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  border-radius: 999px;
+}
+
+@keyframes preloaderOrbit {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes preloaderFloat {
+  0%, 100% { transform: scale(0.97); }
+  50% { transform: scale(1.03); }
+}
 
     /* ================= TOP ANNOUNCEMENT BAR ================= */
     .top-bar {
@@ -1350,16 +1417,28 @@
 </head>
 <body>
 
-  <!-- Preloader -->
-  <div id="preloader" aria-hidden="true">
-    <div class="preloader-logo-wrap">
-      <img src="logo.jpeg" alt="Maa Science Classes Logo" />
+ <!-- Preloader -->
+<div id="preloader" aria-hidden="true">
+  <div class="preloader-stage">
+    <div class="preloader-orbit-wrap">
+      <div class="preloader-ring"></div>
+      <div class="preloader-logo-core">
+        <img
+          src="logo.jpeg"
+          alt="Maa Science Classes Logo"
+          onerror="this.closest('.preloader-logo-core').style.display='none';"
+        />
+      </div>
     </div>
+    <div class="preloader-welcome">WELCOME TO</div>
     <div class="preloader-title">MAA SCIENCE CLASSES</div>
-    <div class="preloader-bar">
-      <div class="preloader-progress"></div>
+    <div class="preloader-sub">Mashrak, Saran, Bihar</div>
+
+    <div class="preloader-track">
+      <div class="preloader-fill" id="preloaderFill"></div>
     </div>
   </div>
+</div>
 
   <!-- Top Announcement Strip -->
   <div class="top-bar">
@@ -1476,7 +1555,6 @@
           <span class="eyebrow">Our Educators</span>
           <h2>Meet Our Expert Faculty</h2>
         </div>
-        <a href="/teachers" class="btn btn-outline">View Full Profiles &rarr;</a>
       </div>
 
       <div class="faculty-grid">
@@ -1630,7 +1708,7 @@
       <div class="notes-cards">
         <div class="pdf-item">
           <div>
-            <h4>Physics Notes</h4>
+            <h4>12th Physics Notes</h4>
             <p>Important derivations &amp; formula sheets</p>
             <a href="/physics-notes" class="pdf-btn">Open PDF &rarr;</a>
           </div>
@@ -1639,7 +1717,7 @@
 
         <div class="pdf-item">
           <div>
-            <h4>Chemistry Notes</h4>
+            <h4>12th Chemistry Notes</h4>
             <p>Physical, Organic &amp; Inorganic reactions</p>
             <a href="/chemistry-notes" class="pdf-btn">Open PDF &rarr;</a>
           </div>
@@ -1648,7 +1726,7 @@
 
         <div class="pdf-item">
           <div>
-            <h4>Mathematics Formulas</h4>
+            <h4>12th Mathematics Formulas</h4>
             <p>Calculus, Vectors &amp; VVI board questions</p>
             <a href="maths-questions.pdf" class="pdf-btn">Open PDF &rarr;</a>
           </div>
@@ -1657,7 +1735,7 @@
 
         <div class="pdf-item">
           <div>
-            <h4>Biology Notes</h4>
+            <h4>12th Biology Notes</h4>
             <p>NCERT diagrams &amp; chapter summaries</p>
             <a href="/biology-notes" class="pdf-btn">Open PDF &rarr;</a>
           </div>
@@ -1908,17 +1986,53 @@
   </a>
 
   <script>
-    // Preloader Hide on Load
-    window.addEventListener("load", function () {
-      const preloader = document.getElementById("preloader");
-      if (!preloader) return;
+ (function () {
+  const preloader = document.getElementById("preloader");
+  const fillBar = document.getElementById("preloaderFill");
+  if (!preloader) return;
+
+  const startTime = Date.now();
+  const minDisplayTime = 1350; // Thoda smooth showcase ke liye (1.35s)
+  let progress = 12;
+  let finished = false;
+
+  function setBar(val) {
+    progress = Math.max(progress, Math.min(100, val));
+    if (fillBar) {
+      fillBar.style.transform = `scaleX(${progress / 100})`;
+    }
+  }
+
+  const stepTimer = setInterval(function () {
+    if (finished || progress >= 88) return;
+    setBar(progress + 10);
+  }, 180);
+
+  function hideNow() {
+    if (finished) return;
+    finished = true;
+    clearInterval(stepTimer);
+    setBar(100);
+
+    setTimeout(function () {
+      preloader.classList.add("hidden");
       setTimeout(function () {
-        preloader.classList.add("hidden");
-        setTimeout(function () {
-          preloader.style.display = "none";
-        }, 450);
-      }, 750);
-    });
+        preloader.style.display = "none";
+      }, 550);
+    }, 260);
+  }
+
+  function scheduleFinish() {
+    const elapsed = Date.now() - startTime;
+    const remaining = Math.max(0, minDisplayTime - elapsed);
+    setTimeout(hideNow, remaining);
+  }
+
+  window.addEventListener("load", scheduleFinish);
+
+  // Safety fallback so it never stays stuck
+  setTimeout(hideNow, 2800);
+})();
 
     document.addEventListener("DOMContentLoaded", function () {
       // Animated Mobile Navigation Toggle
