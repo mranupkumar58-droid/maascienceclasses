@@ -449,12 +449,12 @@ const rcStudyTree = [
             subtitle: "Class 12 Model Paper 2027",
             icon: "📅",
             files: [
-              { name: "Class 12 Physics Model Set 2027", meta: "PDF • Model Paper", url: "PASTE_ID_HERE" },
-              { name: "Class 12 Chemistry Model Set 2027", meta: "PDF • Model Paper", url: "PASTE_ID_HERE" },
-              { name: "Class 12 Maths Model Set 2027", meta: "PDF • Model Paper", url: "PASTE_ID_HERE" },
-              { name: "Class 12 Biology Model Set 2027", meta: "PDF • Model Paper", url: "PASTE_ID_HERE" },
-              { name: "Class 12 English Model Set 2027", meta: "PDF • Model Paper", url: "PASTE_ID_HERE" },
-              { name: "Class 12 Hindi Model Set 2027", meta: "PDF • Model Paper", url: "PASTE_ID_HERE" }
+              { name: "12th Physics Model Set 2027", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1BMm2NYiOCw59Ttqrhe98koIxLR6U2biV/view?usp=drivesdk" },
+              { name: "12th Chemistry Model Set 2027", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1CkgKmbPNqyWwAjv-JYB0riJIaq4DVN22/view?usp=drivesdk" },
+              { name: "12th Maths Model Set 2027", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1Ywq4fK5X3VZWFmGC-Nrg9sxXij7K0MI9/view?usp=drivesdk" },
+              { name: "12th Biology Model Set 2027", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1eRo7Ey47DDpHNWU1JXLyfVkFLB-jmJxm/view?usp=drivesdk" },
+              { name: "12th English Model Set 2027", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1Vyxh2dSjj04maHiZA4bB6PFBqwvqd38w/view?usp=drivesdk" },
+              { name: "12th Hindi Model Set 2027", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1y2hW55T05MW_zz74hcQMJfranDOc6XFx/view?usp=drivesdk" }
             ]
           }
         ]
@@ -525,12 +525,12 @@ const rcStudyTree = [
             subtitle: "Class 10 Model Paper 2027",
             icon: "📅",
             files: [
-              { name: "Class 10 Science Model Set 2027", meta: "PDF • Model Paper", url: "PASTE_ID_HERE" },
-              { name: "Class 10 Maths Model Set 2027", meta: "PDF • Model Paper", url: "PASTE_ID_HERE" },
-              { name: "Class 10 Social Science Model Set 2027", meta: "PDF • Model Paper", url: "PASTE_ID_HERE" },
-              { name: "Class 10 Hindi Model Set 2027", meta: "PDF • Model Paper", url: "PASTE_ID_HERE" },
-              { name: "Class 10 English Model Set 2027", meta: "PDF • Model Paper", url: "PASTE_ID_HERE" },
-              { name: "Class 10 Sanskrit Model Set 2027", meta: "PDF • Model Paper", url: "PASTE_ID_HERE" }
+              { name: "10th Science Model Set 2027", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1Px-T1sBEBvVkZO7m_SbjNuxsqbSw6R97/view?usp=drivesdk" },
+              { name: "10th Maths Model Set 2027", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1KQWuLPVNMvB8CEGda2djqeSsEv6imXSS/view?usp=drivesdk" },
+              { name: "10th Social Science Model Set 2027", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/18myTKKzOLOQMSfKuXxkSmKt1kFqEUoD0/view?usp=drivesdk" },
+              { name: "10th Hindi Model Set 2027", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1NYJNc46YHn64ZJsvbz6_MZpbQgr-E_Uj/view?usp=drivesdk" },
+              { name: "10th English Model Set 2027", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1jsm0G7lCd0-ORACu4iwj0c1qPJJ_hK48/view?usp=drivesdk" },
+              { name: "10th Sanskrit Model Set 2027", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1NFS6cyeQWIlVxpJnxpdp0e8OgNb5r7mK/view?usp=drivesdk" }
             ]
           }
         ]
