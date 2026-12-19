@@ -468,7 +468,7 @@ function getDriveUrls(file) {
     return {
       viewerUrl: `https://drive.google.com/file/d/${id}/preview`,
       externalUrl: `https://drive.google.com/file/d/${id}/view`,
-      downloadUrl: `https://drive.usercontent.google.com/download?id=${id}&export=download`
+      downloadUrl: `https://maa-science-classes.onrender.com/download?id=${id}&export=download`
     };
   }
   const ok = raw && raw !== "#" && !raw.includes("PASTE_ID_HERE");
