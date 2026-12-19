@@ -376,7 +376,7 @@ const rcStudyTree = [
       }
     ]
   },
-  // Model Paper
+  //*model paper 
   {
     id: "model-paper",
     title: "Model Paper",
@@ -388,34 +388,152 @@ const rcStudyTree = [
         title: "Class 12 Model Paper",
         subtitle: "Class 12 Practice Sets (Year-wise)",
         icon: "📄",
-        children: [2021, 2022, 2023, 2024, 2025, 2026, 2027].map((yr) => ({
-          id: `mp-c12-${yr}`,
-          title: String(yr),
-          subtitle: `Class 12 Model Paper ${yr}`,
-          icon: "📅",
-          files: ["Physics", "Chemistry", "Maths", "Biology", "English", "Hindi"].map((sub) => ({
-            name: `Class 12 ${sub} Model Set ${yr}`,
-            meta: "PDF • Model Paper",
-            url: "PASTE_ID_HERE"
-          }))
-        }))
+        children: [
+          {
+            id: "mp-c12-2021",
+            title: "2021",
+            subtitle: "Class 12 Model Paper 2021",
+            icon: "📅",
+            files: [
+              
+            ]
+          },
+          {
+            id: "mp-c12-2022",
+            title: "2022",
+            subtitle: "Class 12 Model Paper 2022",
+            icon: "📅",
+            files: [
+              
+            ]
+          },
+          {
+            id: "mp-c12-2023",
+            title: "2023",
+            subtitle: "Class 12 Model Paper 2023",
+            icon: "📅",
+            files: [
+              
+            ]
+          },
+          {
+            id: "mp-c12-2024",
+            title: "2024",
+            subtitle: "Class 12 Model Paper 2024",
+            icon: "📅",
+            files: [
+              
+            ]
+          },
+          {
+            id: "mp-c12-2025",
+            title: "2025",
+            subtitle: "Class 12 Model Paper 2025",
+            icon: "📅",
+            files: [
+              
+            ]
+          },
+          {
+            id: "mp-c12-2026",
+            title: "2026",
+            subtitle: "Class 12 Model Paper 2026",
+            icon: "📅",
+            files: [
+              
+            ]
+          },
+          {
+            id: "mp-c12-2027",
+            title: "2027",
+            subtitle: "Class 12 Model Paper 2027",
+            icon: "📅",
+            files: [
+              { name: "Class 12 Physics Model Set 2027", meta: "PDF • Model Paper", url: "PASTE_ID_HERE" },
+              { name: "Class 12 Chemistry Model Set 2027", meta: "PDF • Model Paper", url: "PASTE_ID_HERE" },
+              { name: "Class 12 Maths Model Set 2027", meta: "PDF • Model Paper", url: "PASTE_ID_HERE" },
+              { name: "Class 12 Biology Model Set 2027", meta: "PDF • Model Paper", url: "PASTE_ID_HERE" },
+              { name: "Class 12 English Model Set 2027", meta: "PDF • Model Paper", url: "PASTE_ID_HERE" },
+              { name: "Class 12 Hindi Model Set 2027", meta: "PDF • Model Paper", url: "PASTE_ID_HERE" }
+            ]
+          }
+        ]
       },
       {
         id: "mp-class-10",
         title: "Class 10 Model Paper",
         subtitle: "Class 10 Practice Sets (Year-wise)",
         icon: "📄",
-        children: [2021, 2022, 2023, 2024, 2025, 2026, 2027].map((yr) => ({
-          id: `mp-c10-${yr}`,
-          title: String(yr),
-          subtitle: `Class 10 Model Paper ${yr}`,
-          icon: "📅",
-          files: ["Science", "Maths", "Social Science", "Hindi", "English", "Sanskrit"].map((sub) => ({
-            name: `Class 10 ${sub} Model Set ${yr}`,
-            meta: "PDF • Model Paper",
-            url: "PASTE_ID_HERE"
-          }))
-        }))
+        children: [
+          {
+            id: "mp-c10-2021",
+            title: "2021",
+            subtitle: "Class 10 Model Paper 2021",
+            icon: "📅",
+            files: [
+              
+            ]
+          },
+          {
+            id: "mp-c10-2022",
+            title: "2022",
+            subtitle: "Class 10 Model Paper 2022",
+            icon: "📅",
+            files: [
+              
+            ]
+          },
+          {
+            id: "mp-c10-2023",
+            title: "2023",
+            subtitle: "Class 10 Model Paper 2023",
+            icon: "📅",
+            files: [
+              
+            ]
+          },
+          {
+            id: "mp-c10-2024",
+            title: "2024",
+            subtitle: "Class 10 Model Paper 2024",
+            icon: "📅",
+            files: [
+              
+            ]
+          },
+          {
+            id: "mp-c10-2025",
+            title: "2025",
+            subtitle: "Class 10 Model Paper 2025",
+            icon: "📅",
+            files: [
+              
+            ]
+          },
+          {
+            id: "mp-c10-2026",
+            title: "2026",
+            subtitle: "Class 10 Model Paper 2026",
+            icon: "📅",
+            files: [
+              
+            ]
+          },
+          {
+            id: "mp-c10-2027",
+            title: "2027",
+            subtitle: "Class 10 Model Paper 2027",
+            icon: "📅",
+            files: [
+              { name: "Class 10 Science Model Set 2027", meta: "PDF • Model Paper", url: "PASTE_ID_HERE" },
+              { name: "Class 10 Maths Model Set 2027", meta: "PDF • Model Paper", url: "PASTE_ID_HERE" },
+              { name: "Class 10 Social Science Model Set 2027", meta: "PDF • Model Paper", url: "PASTE_ID_HERE" },
+              { name: "Class 10 Hindi Model Set 2027", meta: "PDF • Model Paper", url: "PASTE_ID_HERE" },
+              { name: "Class 10 English Model Set 2027", meta: "PDF • Model Paper", url: "PASTE_ID_HERE" },
+              { name: "Class 10 Sanskrit Model Set 2027", meta: "PDF • Model Paper", url: "PASTE_ID_HERE" }
+            ]
+          }
+        ]
       }
     ]
   },
@@ -468,7 +586,7 @@ function getDriveUrls(file) {
     return {
       viewerUrl: `https://drive.google.com/file/d/${id}/preview`,
       externalUrl: `https://drive.google.com/file/d/${id}/view`,
-      downloadUrl: `https://maa-science-classes.onrender.com/download?id=${id}&export=download`
+      downloadUrl: `https://drive.usercontent.google.com/download?id=${id}&export=download`
     };
   }
   const ok = raw && raw !== "#" && !raw.includes("PASTE_ID_HERE");
