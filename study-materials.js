@@ -390,37 +390,10 @@ const rcStudyTree = [
         icon: "📄",
         children: [
           {
-            id: "mp-c12-2021",
-            title: "2021",
-            subtitle: "Class 12 Model Paper 2021",
-            icon: "📅",
-            files: [
-              
-            ]
-          },
-          {
-            id: "mp-c12-2022",
-            title: "2022",
-            subtitle: "Class 12 Model Paper 2022",
-            icon: "📅",
-            files: [
-              
-            ]
-          },
-          {
-            id: "mp-c12-2023",
-            title: "2023",
-            subtitle: "Class 12 Model Paper 2023",
-            icon: "📅",
-            files: [
-              
-            ]
-          },
-          {
             id: "mp-c12-2024",
             title: "2024",
             subtitle: "Class 12 Model Paper 2024",
-            icon: "📅",
+            icon: "🗓️",
             files: [
               
             ]
@@ -429,7 +402,7 @@ const rcStudyTree = [
             id: "mp-c12-2025",
             title: "2025",
             subtitle: "Class 12 Model Paper 2025",
-            icon: "📅",
+            icon: "🗓️",
             files: [
               
             ]
@@ -438,7 +411,7 @@ const rcStudyTree = [
             id: "mp-c12-2026",
             title: "2026",
             subtitle: "Class 12 Model Paper 2026",
-            icon: "📅",
+            icon: "🗓️",
             files: [
               
             ]
@@ -447,7 +420,7 @@ const rcStudyTree = [
             id: "mp-c12-2027",
             title: "2027",
             subtitle: "Class 12 Model Paper 2027",
-            icon: "📅",
+            icon: "🗓️",
             files: [
               { name: "12th Physics Model Set 2027", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1BMm2NYiOCw59Ttqrhe98koIxLR6U2biV/view?usp=drivesdk" },
               { name: "12th Chemistry Model Set 2027", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1CkgKmbPNqyWwAjv-JYB0riJIaq4DVN22/view?usp=drivesdk" },
@@ -466,64 +439,52 @@ const rcStudyTree = [
         icon: "📄",
         children: [
           {
-            id: "mp-c10-2021",
-            title: "2021",
-            subtitle: "Class 10 Model Paper 2021",
-            icon: "📅",
-            files: [
-              
-            ]
-          },
-          {
-            id: "mp-c10-2022",
-            title: "2022",
-            subtitle: "Class 10 Model Paper 2022",
-            icon: "📅",
-            files: [
-              
-            ]
-          },
-          {
-            id: "mp-c10-2023",
-            title: "2023",
-            subtitle: "Class 10 Model Paper 2023",
-            icon: "📅",
-            files: [
-              
-            ]
-          },
-          {
             id: "mp-c10-2024",
             title: "2024",
             subtitle: "Class 10 Model Paper 2024",
-            icon: "📅",
+            icon: "🗓️",
             files: [
-              
+              { name: "10th Science Model Set 2024", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1SEXk11GL-RpKfgRBI6dxIh1Kqy1Yo_IY/view?usp=drivesdk" },
+              { name: "10th Maths Model Set 2024", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1XwmWS8h8kVdyyC64Ax3Z9ePhQHxlINzE/view?usp=drivesdk" },
+              { name: "10th Social Science Model Set 2024", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1aT7I4cEsonT6RYdBWfguLKylqyQnxBtn/view?usp=drivesdk" },
+              { name: "10th Hindi Model Set 2024", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1ZzrWV5VOTcTEVB-aWJKMhnNeZN2szSwx/view?usp=drivesdk" },
+              { name: "10th English Model Set 2024", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1LwXwH6QJfENxX3YLl1KDUQNsCuVISeB_/view?usp=drivesdk" },
+              { name: "10th Sanskrit Model Set 2024", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1wQ-sszDIx6O_Jf2P-aFWwttZbfiESUEr/view?usp=drivesdk" }
             ]
           },
           {
             id: "mp-c10-2025",
             title: "2025",
             subtitle: "Class 10 Model Paper 2025",
-            icon: "📅",
+            icon: "🗓️",
             files: [
-              
+              { name: "10th Science Model Set 2025", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1zNgBfGzz4sbFsXCWNs5EnTHqZVgTZ97V/view?usp=drivesdk" },
+              { name: "10th Maths Model Set 2025", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1AroFPbydparn7Y88A3Kwgg3IanZBG6w2/view?usp=drivesdk" },
+              { name: "10th Social Science Model Set 2025", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1YWVFVVbmRwAZK9f42jFP0IurhmnmAKcV/view?usp=drivesdk" },
+              { name: "10th Hindi Model Set 2025", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1U9USLorTqUDxIIyZOrfhWxMKqk_2uuYB/view?usp=drivesdk" },
+              { name: "10th English Model Set 2025", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1ijWEa_EkV_XZ3NRm_Hrck28MXmVlj0dU/view?usp=drivesdk" },
+              { name: "10th Sanskrit Model Set 2025", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1XC6K6v0GgNcELg4DxBMOnzlvDMJXgPzf/view?usp=drivesdk" }
             ]
           },
           {
             id: "mp-c10-2026",
             title: "2026",
             subtitle: "Class 10 Model Paper 2026",
-            icon: "📅",
+            icon: "🗓️",
             files: [
-              
+              { name: "10th Science Model Set 2026", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1axZEaZdpCXNOPhw8-6oKN0fgovC1x7-s/view?usp=drivesdk" },
+              { name: "10th Maths Model Set 2026", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1GQLG5oBKnkBeKdMMO4Ia6LpZO34Avfip/view?usp=drivesdk" },
+              { name: "10th Social Science Model Set 2026", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/19StDoBgkftaeRqfvG6_C30F5bHIfqRKC/view?usp=drivesdk" },
+              { name: "10th Hindi Model Set 2026", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1SyNkefbQD3EvNcKbmRXa4G1V9ctMOHIU/view?usp=drivesdk" },
+              { name: "10th English Model Set 2026", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1V56jU-aiZoIvxjKbwaaKZFL-8ceFgPxl/view?usp=drivesdk" },
+              { name: "10th Sanskrit Model Set 2026", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1EVHWZgZRi3nbRBTqT5R6fE6ARMbUJChA/view?usp=drivesdk" }
             ]
           },
           {
             id: "mp-c10-2027",
             title: "2027",
             subtitle: "Class 10 Model Paper 2027",
-            icon: "📅",
+            icon: "🗓️",
             files: [
               { name: "10th Science Model Set 2027", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1Px-T1sBEBvVkZO7m_SbjNuxsqbSw6R97/view?usp=drivesdk" },
               { name: "10th Maths Model Set 2027", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1KQWuLPVNMvB8CEGda2djqeSsEv6imXSS/view?usp=drivesdk" },
@@ -549,14 +510,14 @@ const rcStudyTree = [
         title: "Class 12 Question Bank",
         subtitle: "Class 12 PYQ & VVI Questions",
         icon: "📌",
-        files: [{ name: "Class 12 Science Question Bank PDF", meta: "PDF • PYQ", url: "PASTE_ID_HERE" }]
+        files: [  ]
       },
       {
         id: "qb-class-10",
         title: "Class 10 Question Bank",
         subtitle: "Class 10 PYQ & VVI Questions",
         icon: "📌",
-        files: [{ name: "Class 10 All Subjects Question Bank PDF", meta: "PDF • PYQ", url: "PASTE_ID_HERE" }]
+        files: [  ]
       }
     ]
   }
