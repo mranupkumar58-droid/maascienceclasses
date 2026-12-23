@@ -127,14 +127,18 @@ const rcStudyTree = [
             title: "Science",
             subtitle: "Class 9 Science NCERT",
             icon: "🧪",
-            files: [{ name: "Class 9 Science NCERT Book PDF", meta: "PDF • NCERT", url: "PASTE_ID_HERE" }]
+            files: [
+              
+            ]
           },
           {
             id: "c9-maths",
             title: "Mathematics",
             subtitle: "Class 9 Mathematics NCERT",
             icon: "📐",
-            files: [{ name: "Class 9 Mathematics NCERT Book PDF", meta: "PDF • NCERT", url: "PASTE_ID_HERE" }]
+            files: [
+
+            ]
           },
           {
             id: "c9-sst",
@@ -147,28 +151,36 @@ const rcStudyTree = [
                 title: "History",
                 subtitle: "India and the Contemporary World - I",
                 icon: "🏛️",
-                files: [{ name: "Class 9 History NCERT PDF", meta: "PDF • NCERT", url: "PASTE_ID_HERE" }]
+                files: [
+
+                ]
               },
               {
                 id: "c9-sst-geography",
                 title: "Geography",
                 subtitle: "Contemporary India - I",
                 icon: "🗺️",
-                files: [{ name: "Class 9 Geography NCERT PDF", meta: "PDF • NCERT", url: "PASTE_ID_HERE" }]
+                files: [
+
+                ]
               },
               {
                 id: "c9-sst-civics",
                 title: "Political Science",
                 subtitle: "Democratic Politics - I",
                 icon: "⚖️",
-                files: [{ name: "Class 9 Political Science NCERT PDF", meta: "PDF • NCERT", url: "PASTE_ID_HERE" }]
+                files: [
+
+                ]
               },
               {
                 id: "c9-sst-economics",
                 title: "Economics",
                 subtitle: "Economics",
                 icon: "📊",
-                files: [{ name: "Class 9 Economics NCERT PDF", meta: "PDF • NCERT", url: "PASTE_ID_HERE" }]
+                files: [
+
+                ]
               }
             ]
           }
@@ -185,14 +197,18 @@ const rcStudyTree = [
             title: "Science",
             subtitle: "Class 10 Science NCERT",
             icon: "⚗️",
-            files: [{ name: "Class 10 Science NCERT Book PDF", meta: "PDF • NCERT", url: "PASTE_ID_HERE" }]
+            files: [
+
+            ]
           },
           {
             id: "c10-maths",
             title: "Mathematics",
             subtitle: "Class 10 Mathematics NCERT",
             icon: "📐",
-            files: [{ name: "Class 10 Mathematics NCERT Book PDF", meta: "PDF • NCERT", url: "PASTE_ID_HERE" }]
+            files: [
+
+            ]
           },
           {
             id: "c10-sst",
@@ -205,28 +221,49 @@ const rcStudyTree = [
                 title: "History",
                 subtitle: "India and the Contemporary World - II",
                 icon: "🏛️",
-                files: [{ name: "Class 10 History NCERT PDF", meta: "PDF • NCERT", url: "PASTE_ID_HERE" }]
+                files: [
+                  { name: "10th (History) Chapter 1", meta: "PDF • NCERT", url: "https://drive.google.com/file/d/1UhfCBPj1Zm-yb18ZU0onSn4JrivBiWMl/view?usp=drivesdk" },
+                  { name: "10th (History) Chapter 2", meta: "PDF • NCERT", url: "https://drive.google.com/file/d/11L2Ulbhys0HPRKYlqVBpkS5JvCePNYX3/view?usp=drivesdk" },
+                  { name: "10th (History) Chapter 3", meta: "PDF • NCERT", url: "https://drive.google.com/file/d/1EbB6c9cTeGKd9KS6SUXvcXUMqaHBulYE/view?usp=drivesdk" },
+                  { name: "10th (History) Chapter 4", meta: "PDF • NCERT", url: "https://drive.google.com/file/d/1Q9EGjpabfg7bNUqRDIyqawUviF1swDeo/view?usp=drivesdk" },
+                  { name: "10th (History) Chapter 5", meta: "PDF • NCERT", url: "https://drive.google.com/file/d/1ifUyeOlo9Sfu-aSQl6q2-yRvwWxu7mBq/view?usp=drivesdk" },
+                  { name: "10th (History) Chapter 6", meta: "PDF • NCERT", url: "https://drive.google.com/file/d/1KIf3G9wk1zO7h7U-SvekkFHaV2BAt_O-/view?usp=drivesdk" },
+                  { name: "10th (History) Chapter 7", meta: "PDF • NCERT", url: "https://drive.google.com/file/d/1AfSp2JRIPX2yeUsDs-lkDRyjYl7didUE/view?usp=drivesdk" },
+                  { name: "10th (History) Chapter 8", meta: "PDF • NCERT", url: "https://drive.google.com/file/d/1oCn7o7vY38yvq29rS1YK-LcofkuN2332/view?usp=drivesdk" }
+                ]
               },
               {
                 id: "c10-sst-geography",
                 title: "Geography",
                 subtitle: "Contemporary India - II",
                 icon: "🗺️",
-                files: [{ name: "Class 10 Geography NCERT PDF", meta: "PDF • NCERT", url: "PASTE_ID_HERE" }]
+                files: [
+                  { name: "10th (Geography) Chapter 1", meta: "PDF • NCERT", url: "https://drive.google.com/file/d/1rp6XfBqDq21TzRtiQ6TK-RIebn4-_2uP/view?usp=drivesdk" },
+                  { name: "10th (Geography) Chapter 2", meta: "PDF • NCERT", url: "https://drive.google.com/file/d/1dAr_mZv88i2c8m9V5pjaSaY7rsq8V4R2/view?usp=drivesdk" },
+                  { name: "10th (Geography) Chapter 3", meta: "PDF • NCERT", url: "https://drive.google.com/file/d/1b6vTk0_HaYsaqw51MGrbjRhjl349zjjQ/view?usp=drivesdk" },
+                  { name: "10th (Geography) Chapter 4", meta: "PDF • NCERT", url: "https://drive.google.com/file/d/1_XuduozIVuZYRahHUQRfrhxhr2lCYSsA/view?usp=drivesdk" },
+                  { name: "10th (Geography) Chapter 5", meta: "PDF • NCERT", url: "https://drive.google.com/file/d/1X9A9eUsRB3OxV9lvsa7S1dhxEA5S8mNN/view?usp=drivesdk" },
+                  { name: "10th (Geography) Chapter 6", meta: "PDF • NCERT", url: "https://drive.google.com/file/d/1HJYWrjbRMyH2LDB-3vV9uqYcZBwckcOK/view?usp=drivesdk" },
+                  { name: "10th (Geography) Chapter 7", meta: "PDF • NCERT", url: "https://drive.google.com/file/d/1x-STQZNQrCkTKla8NtwbH2nPKnoOpHSd/view?usp=drivesdk " }
+                ]
               },
               {
                 id: "c10-sst-civics",
                 title: "Political Science",
                 subtitle: "Democratic Politics - II",
                 icon: "⚖️",
-                files: [{ name: "Class 10 Political Science NCERT PDF", meta: "PDF • NCERT", url: "PASTE_ID_HERE" }]
+                files: [
+
+                ]
               },
               {
                 id: "c10-sst-economics",
                 title: "Economics",
                 subtitle: "Understanding Economic Development",
                 icon: "📊",
-                files: [{ name: "Class 10 Economics NCERT PDF", meta: "PDF • NCERT", url: "PASTE_ID_HERE" }]
+                files: [
+
+                ]
               }
             ]
           }
@@ -244,8 +281,7 @@ const rcStudyTree = [
             subtitle: "Class 11 Physics NCERT",
             icon: "⚡",
             files: [
-              { name: "Class 11 Physics Part 1 PDF", meta: "PDF • NCERT", url: "PASTE_ID_HERE" },
-              { name: "Class 11 Physics Part 2 PDF", meta: "PDF • NCERT", url: "PASTE_ID_HERE" }
+              
             ]
           },
           {
@@ -254,8 +290,7 @@ const rcStudyTree = [
             subtitle: "Class 11 Chemistry NCERT",
             icon: "🧪",
             files: [
-              { name: "Class 11 Chemistry Part 1 PDF", meta: "PDF • NCERT", url: "PASTE_ID_HERE" },
-              { name: "Class 11 Chemistry Part 2 PDF", meta: "PDF • NCERT", url: "PASTE_ID_HERE" }
+              
             ]
           },
           {
@@ -263,14 +298,18 @@ const rcStudyTree = [
             title: "Mathematics",
             subtitle: "Class 11 Mathematics NCERT",
             icon: "📐",
-            files: [{ name: "Class 11 Mathematics NCERT PDF", meta: "PDF • NCERT", url: "PASTE_ID_HERE" }]
+            files: [
+
+            ]
           },
           {
             id: "c11-biology",
             title: "Biology",
             subtitle: "Class 11 Biology NCERT",
             icon: "🧬",
-            files: [{ name: "Class 11 Biology NCERT PDF", meta: "PDF • NCERT", url: "PASTE_ID_HERE" }]
+            files: [
+
+            ]
           }
         ]
       },
@@ -395,7 +434,12 @@ const rcStudyTree = [
             subtitle: "Class 12 Model Paper 2024",
             icon: "🗓️",
             files: [
-              
+              { name: "12th Physics Model Set 2024", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1AsuwB63G6v5tQqhLfSycX7uIuucdE6ei/view?usp=drivesdk" },
+              { name: "12th Chemistry Model Set 2024", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1K9b1k_s45hf3_cxu8Pyo-AIlEDYjXMA4/view?usp=drivesdk" },
+              { name: "12th Maths Model Set 2024", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1bFxIPF_V7Ir_YP19lG2TBET3MvGIH1t9/view?usp=drivesdk" },
+              { name: "12th Biology Model Set 2024", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1kWje7q-orTyvJTXXvq1l4VwNASprEORT/view?usp=drivesdk" },
+              { name: "12th English Model Set 2024", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1YGqSCBsVtBqqST1CyZgqz2Lew6lt3jRV/view?usp=drivesdk" },
+              { name: "12th Hindi Model Set 2024", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1BGRGnju-QcstP5f5JKM56H5y7PO_f_AY/view?usp=drivesdk" }
             ]
           },
           {
@@ -404,7 +448,12 @@ const rcStudyTree = [
             subtitle: "Class 12 Model Paper 2025",
             icon: "🗓️",
             files: [
-              
+              { name: "12th Physics Model Set 2025", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1HOD1lBDJUpJhOLjwdPyU_-2J7KD2mWq1/view?usp=drivesdk" },
+              { name: "12th Chemistry Model Set 2025", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/174EQqvGQPw-Wz6a4ZpyYUG6-y2ZHk6Rt/view?usp=drivesdk" },
+              { name: "12th Maths Model Set 2025", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1AeK3e1aUyH23Ckv0f8wEXGedYNH3MzWE/view?usp=drivesdk" },
+              { name: "12th Biology Model Set 2025", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1Rlb41RSdjq84tlIDPWjbHYFFykqa2hku/view?usp=drivesdk" },
+              { name: "12th English Model Set 2025", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1nNv_iV-4fjWUiRmDbtVmvqZw3koozyfY/view?usp=drivesdk" },
+              { name: "12th Hindi Model Set 2025", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/15-CXxixDexDEDVR4DgVH-WoX9R-0gHLK/view?usp=drivesdk" }
             ]
           },
           {
@@ -413,7 +462,12 @@ const rcStudyTree = [
             subtitle: "Class 12 Model Paper 2026",
             icon: "🗓️",
             files: [
-              
+              { name: "12th Physics Model Set 2026", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1a5fxeETEr3Y6Gh23A9XpF4Nt4FExTBcW/view?usp=drivesdk" },
+              { name: "12th Chemistry Model Set 2026", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1nUzn_Lf2GWraYeJPuCXeZB32awgqpKzi/view?usp=drivesdk" },
+              { name: "12th Maths Model Set 2026", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1PjFbt68vteEkqbfTOoXEMmO2ouZIv5RH/view?usp=drivesdk" },
+              { name: "12th Biology Model Set 2026", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1lM5PqrdgqcRL0MUJ5qX7T6SBml6y3Yam/view?usp=drivesdk" },
+              { name: "12th English Model Set 2026", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/1TsDF9ZJL_07bjC0e_5_aJBM3sr18azwY/view?usp=drivesdk" },
+              { name: "12th Hindi Model Set 2026", meta: "PDF • Model Paper", url: "https://drive.google.com/file/d/11qXxhb17UxntRr9y28BwLto5Ya_oT8I0/view?usp=drivesdk" }
             ]
           },
           {
